@@ -1,0 +1,390 @@
+{
+  "name": "us-homelessness",
+  "title": "US homelessness point-in-time estimates",
+  "description": "HUD state, territory and national sheltered and unsheltered PIT estimates, 2007–2025. Raw reported values preserved; comparable total and unsheltered trends omit incomplete 2021 counts. Frozen 2025 workbook snapshot.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US federal government public-domain data; HUD Web Publication Standards section 1D",
+      "path": "https://www.hud.gov/sites/documents/webpubstandards.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HUD 2007–2025 PIT Counts by State workbook",
+      "path": "https://www.huduser.gov/portal/sites/default/files/xls/2007-2025-PIT-Counts-by-State.xlsb"
+    },
+    {
+      "title": "HUD 2025 AHAR Part 1 report and methods",
+      "path": "https://www.huduser.gov/portal/sites/default/files/pdf/2025-AHAR-Part-1.pdf"
+    },
+    {
+      "title": "HUD 2025 AHAR source page",
+      "path": "https://www.huduser.gov/portal/datasets/ahar/2025-ahar-part-1-pit-estimates-of-homelessness-in-the-us.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "geography-year",
+      "path": "data/geography-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "PIT reporting year, 2007–2025. Typically a single night in January; authorised exceptions occur."
+          },
+          {
+            "name": "geography_code",
+            "type": "string",
+            "description": "Source state/territory postal code; source Total mapped to US. AS is absent before 2020, rather than backfilled."
+          },
+          {
+            "name": "geography_name",
+            "type": "string",
+            "description": "Name from workbook CoCs, States, DDs lookup; US identifies national HUD reporting coverage, including reporting territories."
+          },
+          {
+            "name": "geography_type",
+            "type": "string",
+            "description": "state, district (DC), territory, or national. National rows overlap and must not be added to state/territory rows."
+          },
+          {
+            "name": "reported_overall_homeless",
+            "type": "integer",
+            "description": "Original reported total. 2021 includes only partial unsheltered reporting and is not a comparable national/state total. Missing source cells stay empty."
+          },
+          {
+            "name": "reported_sheltered_homeless",
+            "type": "integer",
+            "description": "Original sheltered count in emergency shelter, transitional housing and safe havens. Retained in 2021."
+          },
+          {
+            "name": "reported_unsheltered_homeless",
+            "type": "integer",
+            "description": "Original reported unsheltered count; incomplete in 2021. Missing source cells stay empty."
+          },
+          {
+            "name": "overall_homeless_comparable",
+            "type": "integer",
+            "description": "Reported overall count with all 2021 observations suppressed and source missing values preserved. This filter does not correct other method, participation or coverage changes."
+          },
+          {
+            "name": "unsheltered_homeless_comparable",
+            "type": "integer",
+            "description": "Reported unsheltered count with all 2021 observations suppressed and source missing values preserved. 2025 official totals include local carryforwards."
+          },
+          {
+            "name": "overall_unsheltered_comparable",
+            "type": "boolean",
+            "description": "False in 2021 or when source counts are missing. True means eligible for this package’s trend resource, not complete historical methodological equivalence."
+          },
+          {
+            "name": "comparability_note",
+            "type": "string",
+            "description": "source_counts_missing; covid_incomplete_unsheltered_2021; 2025_carryforward_rules_apply; or published_count_method_changes_apply. 2025 note identifies the national methodology and does not assert every local value was carried forward."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "geography_code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "national-trend",
+      "path": "data/national-trend.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "PIT reporting year, 2007–2025. Typically a single night in January; authorised exceptions occur."
+          },
+          {
+            "name": "overall_homeless",
+            "type": "integer",
+            "description": "National reported overall count except 2021, which is deliberately empty because of incomplete unsheltered reporting."
+          },
+          {
+            "name": "sheltered_homeless",
+            "type": "integer",
+            "description": "National sheltered count, including 2021."
+          },
+          {
+            "name": "unsheltered_homeless",
+            "type": "integer",
+            "description": "National reported unsheltered count except 2021, deliberately empty."
+          },
+          {
+            "name": "unsheltered_share_percent",
+            "type": "number",
+            "description": "100 × unsheltered_homeless / overall_homeless; empty in 2021. Share of the PIT estimate, not the general population."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "latest-state-shares",
+      "path": "data/latest-state-shares.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "PIT reporting year, 2007–2025. Typically a single night in January; authorised exceptions occur."
+          },
+          {
+            "name": "geography_code",
+            "type": "string",
+            "description": "Source state/territory postal code; source Total mapped to US. AS is absent before 2020, rather than backfilled."
+          },
+          {
+            "name": "geography_name",
+            "type": "string",
+            "description": "Name from workbook CoCs, States, DDs lookup; US identifies national HUD reporting coverage, including reporting territories."
+          },
+          {
+            "name": "overall_homeless",
+            "type": "integer",
+            "description": "2025 reported overall PIT count."
+          },
+          {
+            "name": "unsheltered_homeless",
+            "type": "integer",
+            "description": "2025 reported unsheltered PIT count, under official carryforward rules."
+          },
+          {
+            "name": "unsheltered_share_percent",
+            "type": "number",
+            "description": "100 × unsheltered / overall. Among 50 states and DC only; territories remain in geography-year.csv."
+          },
+          {
+            "name": "display_order",
+            "type": "integer",
+            "description": "Descending order by unsheltered share, with geography code as tie-breaker, for chart selection."
+          }
+        ],
+        "primaryKey": [
+          "geography_code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "national-pit-trend",
+      "title": "HUD national point-in-time estimates, 2007–2025",
+      "description": "Counts on one night, typically in January. Overall and unsheltered lines have an explicit 2021 gap; sheltered counts remain. 2025 includes official carryforwards of some 2024 local counts.",
+      "resourceName": "national-trend",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 75,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "People in the PIT estimate",
+          "domain": [
+            0,
+            850000
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "overall_homeless",
+            "stroke": "#2563eb",
+            "tip": true,
+            "filter": [
+              {
+                "field": "year",
+                "lte": 2020
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "overall_homeless",
+            "stroke": "#2563eb",
+            "tip": true,
+            "filter": [
+              {
+                "field": "year",
+                "gte": 2022
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 745652,
+                "label": "Overall"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#2563eb",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -10
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "sheltered_homeless",
+            "stroke": "#15803d",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 479332,
+                "label": "Sheltered"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#15803d",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -10
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "unsheltered_homeless",
+            "stroke": "#b45309",
+            "tip": true,
+            "filter": [
+              {
+                "field": "year",
+                "lte": 2020
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "unsheltered_homeless",
+            "stroke": "#b45309",
+            "tip": true,
+            "filter": [
+              {
+                "field": "year",
+                "gte": 2022
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 266320,
+                "label": "Unsheltered"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#b45309",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2021,
+                "value": 630000,
+                "label": "2021: incomplete unsheltered count"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "fill": "#6b7280",
+            "dy": -8
+          }
+        ]
+      }
+    },
+    {
+      "name": "latest-state-unsheltered-shares",
+      "title": "Highest unsheltered shares among states and DC, 2025",
+      "description": "Fifteen highest shares of each jurisdiction’s reported PIT total; this is not a population homelessness rate. Official 2025 counts may include local 2024 carryforwards. Territories remain in the main data but are not part of this state/DC comparison.",
+      "resourceName": "latest-state-shares",
+      "specType": "plot",
+      "spec": {
+        "height": 500,
+        "marginLeft": 140,
+        "x": {
+          "grid": true,
+          "label": "Unsheltered share of PIT count (%)",
+          "domain": [
+            0,
+            70
+          ]
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "unsheltered_share_percent",
+            "y": "geography_name",
+            "fill": "#b45309",
+            "sort": "-unsheltered_share_percent",
+            "filter": [
+              {
+                "field": "display_order",
+                "lte": 15
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

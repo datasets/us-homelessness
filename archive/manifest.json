@@ -1,0 +1,33 @@
+[
+  {
+    "file": "hud-web-standards.pdf",
+    "url": "https://www.hud.gov/sites/documents/webpubstandards.pdf",
+    "bytes": 245853,
+    "sha256": "a3c7695daad70e117c64d3522fe4855e1689ccde744e7dbe88258e7cecdf12f8",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "source-page.html",
+    "url": "https://www.huduser.gov/portal/datasets/ahar/2025-ahar-part-1-pit-estimates-of-homelessness-in-the-us.html",
+    "bytes": 71542,
+    "sha256": "f494157db87a5dcba611eddc2e8368b0237b1da29dd6946be42edf11a3f9daf3",
+    "retrieved": "2026-12-10",
+    "method": "normal browser navigation"
+  },
+  {
+    "file": "pit-2007-2025.xlsb",
+    "url": "https://www.huduser.gov/portal/sites/default/files/xls/2007-2025-PIT-Counts-by-State.xlsb",
+    "bytes": 1967476,
+    "sha256": "c04ebcbe51c87fd4b1c7e02b8285c86388d44b572d433b52c36403921d5a9e9a",
+    "retrieved": "2026-12-10",
+    "method": "browser download from official page"
+  },
+  {
+    "file": "ahar-2025.pdf",
+    "url": "https://www.huduser.gov/portal/sites/default/files/pdf/2025-AHAR-Part-1.pdf",
+    "bytes": 26794441,
+    "sha256": "c303bf7aa8735407be26e9ceb1f62c4cbf826264fdbc60fffca21028b38cce81",
+    "retrieved": "2026-12-10",
+    "method": "browser session request"
+  }
+]

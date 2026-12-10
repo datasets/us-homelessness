@@ -1,0 +1,1071 @@
+year,geography_code,geography_name,geography_type,reported_overall_homeless,reported_sheltered_homeless,reported_unsheltered_homeless,overall_homeless_comparable,unsheltered_homeless_comparable,overall_unsheltered_comparable,comparability_note
+2007,AK,Alaska,state,1642,1387,255,1642,255,true,published_count_method_changes_apply
+2007,AL,Alabama,state,5452,3796,1656,5452,1656,true,published_count_method_changes_apply
+2007,AR,Arkansas,state,3836,2285,1551,3836,1551,true,published_count_method_changes_apply
+2007,AZ,Arizona,state,14646,8618,6028,14646,6028,true,published_count_method_changes_apply
+2007,CA,California,state,138986,48511,90475,138986,90475,true,published_count_method_changes_apply
+2007,CO,Colorado,state,14225,6971,7254,14225,7254,true,published_count_method_changes_apply
+2007,CT,Connecticut,state,4482,3671,811,4482,811,true,published_count_method_changes_apply
+2007,DC,District of Columbia,district,5320,4980,340,5320,340,true,published_count_method_changes_apply
+2007,DE,Delaware,state,1061,854,207,1061,207,true,published_count_method_changes_apply
+2007,FL,Florida,state,48069,20529,27540,48069,27540,true,published_count_method_changes_apply
+2007,GA,Georgia,state,19639,8341,11298,19639,11298,true,published_count_method_changes_apply
+2007,GU,Guam,territory,725,103,622,725,622,true,published_count_method_changes_apply
+2007,HI,Hawaii,state,6070,2712,3358,6070,3358,true,published_count_method_changes_apply
+2007,IA,Iowa,state,2734,2441,293,2734,293,true,published_count_method_changes_apply
+2007,ID,Idaho,state,1749,1125,624,1749,624,true,published_count_method_changes_apply
+2007,IL,Illinois,state,15487,12171,3316,15487,3316,true,published_count_method_changes_apply
+2007,IN,Indiana,state,7358,6096,1262,7358,1262,true,published_count_method_changes_apply
+2007,KS,Kansas,state,2111,1829,282,2111,282,true,published_count_method_changes_apply
+2007,KY,Kentucky,state,8061,5940,2121,8061,2121,true,published_count_method_changes_apply
+2007,LA,Louisiana,state,5494,3917,1577,5494,1577,true,published_count_method_changes_apply
+2007,MA,Massachusetts,state,15127,13713,1414,15127,1414,true,published_count_method_changes_apply
+2007,MD,Maryland,state,9628,6418,3210,9628,3210,true,published_count_method_changes_apply
+2007,ME,Maine,state,2638,2576,62,2638,62,true,published_count_method_changes_apply
+2007,MI,Michigan,state,28295,11552,16743,28295,16743,true,published_count_method_changes_apply
+2007,MN,Minnesota,state,7323,5878,1445,7323,1445,true,published_count_method_changes_apply
+2007,MO,Missouri,state,6247,5137,1110,6247,1110,true,published_count_method_changes_apply
+2007,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2007,MS,Mississippi,state,1377,851,526,1377,526,true,published_count_method_changes_apply
+2007,MT,Montana,state,1150,855,295,1150,295,true,published_count_method_changes_apply
+2007,NC,North Carolina,state,11802,7879,3923,11802,3923,true,published_count_method_changes_apply
+2007,ND,North Dakota,state,636,577,59,636,59,true,published_count_method_changes_apply
+2007,NE,Nebraska,state,3531,3007,524,3531,524,true,published_count_method_changes_apply
+2007,NH,New Hampshire,state,2248,1273,975,2248,975,true,published_count_method_changes_apply
+2007,NJ,New Jersey,state,17314,14836,2478,17314,2478,true,published_count_method_changes_apply
+2007,NM,New Mexico,state,3015,1748,1267,3015,1267,true,published_count_method_changes_apply
+2007,NV,Nevada,state,8642,4818,3824,8642,3824,true,published_count_method_changes_apply
+2007,NY,New York,state,62601,57281,5320,62601,5320,true,published_count_method_changes_apply
+2007,OH,Ohio,state,11264,9380,1884,11264,1884,true,published_count_method_changes_apply
+2007,OK,Oklahoma,state,4221,3089,1132,4221,1132,true,published_count_method_changes_apply
+2007,OR,Oregon,state,17590,8329,9261,17590,9261,true,published_count_method_changes_apply
+2007,PA,Pennsylvania,state,16220,14741,1479,16220,1479,true,published_count_method_changes_apply
+2007,PR,Puerto Rico,territory,4309,1368,2941,4309,2941,true,published_count_method_changes_apply
+2007,RI,Rhode Island,state,1372,1323,49,1372,49,true,published_count_method_changes_apply
+2007,SC,South Carolina,state,5660,3086,2574,5660,2574,true,published_count_method_changes_apply
+2007,SD,South Dakota,state,579,538,41,579,41,true,published_count_method_changes_apply
+2007,TN,Tennessee,state,11210,6446,4764,11210,4764,true,published_count_method_changes_apply
+2007,TX,Texas,state,39788,22882,16906,39788,16906,true,published_count_method_changes_apply
+2007,US,United States (HUD reporting coverage),national,647258,391401,255857,647258,255857,true,published_count_method_changes_apply
+2007,UT,Utah,state,3011,2698,313,3011,313,true,published_count_method_changes_apply
+2007,VA,Virginia,state,9746,7567,2179,9746,2179,true,published_count_method_changes_apply
+2007,VI,Virgin Islands,territory,559,72,487,559,487,true,published_count_method_changes_apply
+2007,VT,Vermont,state,1035,720,315,1035,315,true,published_count_method_changes_apply
+2007,WA,Washington,state,23379,16857,6522,23379,6522,true,published_count_method_changes_apply
+2007,WI,Wisconsin,state,5648,5085,563,5648,563,true,published_count_method_changes_apply
+2007,WV,West Virginia,state,2409,2147,262,2409,262,true,published_count_method_changes_apply
+2007,WY,Wyoming,state,537,397,140,537,140,true,published_count_method_changes_apply
+2008,AK,Alaska,state,1646,1452,194,1646,194,true,published_count_method_changes_apply
+2008,AL,Alabama,state,5387,3843,1544,5387,1544,true,published_count_method_changes_apply
+2008,AR,Arkansas,state,3255,2020,1235,3255,1235,true,published_count_method_changes_apply
+2008,AZ,Arizona,state,12488,6970,5518,12488,5518,true,published_count_method_changes_apply
+2008,CA,California,state,136531,46965,89566,136531,89566,true,published_count_method_changes_apply
+2008,CO,Colorado,state,14747,6877,7870,14747,7870,true,published_count_method_changes_apply
+2008,CT,Connecticut,state,4627,4020,607,4627,607,true,published_count_method_changes_apply
+2008,DC,District of Columbia,district,6044,5666,378,6044,378,true,published_count_method_changes_apply
+2008,DE,Delaware,state,933,862,71,933,71,true,published_count_method_changes_apply
+2008,FL,Florida,state,50158,20724,29434,50158,29434,true,published_count_method_changes_apply
+2008,GA,Georgia,state,19095,8865,10230,19095,10230,true,published_count_method_changes_apply
+2008,GU,Guam,territory,725,103,622,725,622,true,published_count_method_changes_apply
+2008,HI,Hawaii,state,6061,2703,3358,6061,3358,true,published_count_method_changes_apply
+2008,IA,Iowa,state,3346,3087,259,3346,259,true,published_count_method_changes_apply
+2008,ID,Idaho,state,1464,1250,214,1464,214,true,published_count_method_changes_apply
+2008,IL,Illinois,state,14724,11480,3244,14724,3244,true,published_count_method_changes_apply
+2008,IN,Indiana,state,7395,5923,1472,7395,1472,true,published_count_method_changes_apply
+2008,KS,Kansas,state,1738,1500,238,1738,238,true,published_count_method_changes_apply
+2008,KY,Kentucky,state,8137,6195,1942,8137,1942,true,published_count_method_changes_apply
+2008,LA,Louisiana,state,5481,3700,1781,5481,1781,true,published_count_method_changes_apply
+2008,MA,Massachusetts,state,14506,13437,1069,14506,1069,true,published_count_method_changes_apply
+2008,MD,Maryland,state,9219,6054,3165,9219,3165,true,published_count_method_changes_apply
+2008,ME,Maine,state,2632,2588,44,2632,44,true,published_count_method_changes_apply
+2008,MI,Michigan,state,28248,11781,16467,28248,16467,true,published_count_method_changes_apply
+2008,MN,Minnesota,state,7644,6270,1374,7644,1374,true,published_count_method_changes_apply
+2008,MO,Missouri,state,7687,5607,2080,7687,2080,true,published_count_method_changes_apply
+2008,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2008,MS,Mississippi,state,1961,1206,755,1961,755,true,published_count_method_changes_apply
+2008,MT,Montana,state,1417,1007,410,1417,410,true,published_count_method_changes_apply
+2008,NC,North Carolina,state,12411,8025,4386,12411,4386,true,published_count_method_changes_apply
+2008,ND,North Dakota,state,615,596,19,615,19,true,published_count_method_changes_apply
+2008,NE,Nebraska,state,3985,3227,758,3985,758,true,published_count_method_changes_apply
+2008,NH,New Hampshire,state,2019,1535,484,2019,484,true,published_count_method_changes_apply
+2008,NJ,New Jersey,state,13832,11860,1972,13832,1972,true,published_count_method_changes_apply
+2008,NM,New Mexico,state,3015,1748,1267,3015,1267,true,published_count_method_changes_apply
+2008,NV,Nevada,state,8726,4863,3863,8726,3863,true,published_count_method_changes_apply
+2008,NY,New York,state,61125,56516,4609,61125,4609,true,published_count_method_changes_apply
+2008,OH,Ohio,state,12912,10377,2535,12912,2535,true,published_count_method_changes_apply
+2008,OK,Oklahoma,state,3846,2803,1043,3846,1043,true,published_count_method_changes_apply
+2008,OR,Oregon,state,20653,9946,10707,20653,10707,true,published_count_method_changes_apply
+2008,PA,Pennsylvania,state,15378,14079,1299,15378,1299,true,published_count_method_changes_apply
+2008,PR,Puerto Rico,territory,3012,810,2202,3012,2202,true,published_count_method_changes_apply
+2008,RI,Rhode Island,state,1196,1142,54,1196,54,true,published_count_method_changes_apply
+2008,SC,South Carolina,state,5660,3086,2574,5660,2574,true,published_count_method_changes_apply
+2008,SD,South Dakota,state,579,538,41,579,41,true,published_count_method_changes_apply
+2008,TN,Tennessee,state,9705,5660,4045,9705,4045,true,published_count_method_changes_apply
+2008,TX,Texas,state,40190,24080,16110,40190,16110,true,published_count_method_changes_apply
+2008,US,United States (HUD reporting coverage),national,639784,386361,253423,639784,253423,true,published_count_method_changes_apply
+2008,UT,Utah,state,3434,3178,256,3434,256,true,published_count_method_changes_apply
+2008,VA,Virginia,state,8469,6895,1574,8469,1574,true,published_count_method_changes_apply
+2008,VI,Virgin Islands,territory,602,115,487,602,487,true,published_count_method_changes_apply
+2008,VT,Vermont,state,954,696,258,954,258,true,published_count_method_changes_apply
+2008,WA,Washington,state,21954,15456,6498,21954,6498,true,published_count_method_changes_apply
+2008,WI,Wisconsin,state,5449,4934,515,5449,515,true,published_count_method_changes_apply
+2008,WV,West Virginia,state,2016,1422,594,2016,594,true,published_count_method_changes_apply
+2008,WY,Wyoming,state,751,619,132,751,132,true,published_count_method_changes_apply
+2009,AK,Alaska,state,1992,1665,327,1992,327,true,published_count_method_changes_apply
+2009,AL,Alabama,state,6080,3913,2167,6080,2167,true,published_count_method_changes_apply
+2009,AR,Arkansas,state,2852,1730,1122,2852,1122,true,published_count_method_changes_apply
+2009,AZ,Arizona,state,14721,8366,6355,14721,6355,true,published_count_method_changes_apply
+2009,CA,California,state,123678,50777,72901,123678,72901,true,published_count_method_changes_apply
+2009,CO,Colorado,state,15268,9031,6237,15268,6237,true,published_count_method_changes_apply
+2009,CT,Connecticut,state,4605,4103,502,4605,502,true,published_count_method_changes_apply
+2009,DC,District of Columbia,district,6228,5907,321,6228,321,true,published_count_method_changes_apply
+2009,DE,Delaware,state,1130,1083,47,1130,47,true,published_count_method_changes_apply
+2009,FL,Florida,state,55599,21867,33732,55599,33732,true,published_count_method_changes_apply
+2009,GA,Georgia,state,20360,9419,10941,20360,10941,true,published_count_method_changes_apply
+2009,GU,Guam,territory,1088,182,906,1088,906,true,published_count_method_changes_apply
+2009,HI,Hawaii,state,5782,3268,2514,5782,2514,true,published_count_method_changes_apply
+2009,IA,Iowa,state,3380,3221,159,3380,159,true,published_count_method_changes_apply
+2009,ID,Idaho,state,1939,1477,462,1939,462,true,published_count_method_changes_apply
+2009,IL,Illinois,state,14055,11851,2204,14055,2204,true,published_count_method_changes_apply
+2009,IN,Indiana,state,6984,5206,1778,6984,1778,true,published_count_method_changes_apply
+2009,KS,Kansas,state,1892,1696,196,1892,196,true,published_count_method_changes_apply
+2009,KY,Kentucky,state,5999,5299,700,5999,700,true,published_count_method_changes_apply
+2009,LA,Louisiana,state,12504,4118,8386,12504,8386,true,published_count_method_changes_apply
+2009,MA,Massachusetts,state,15482,14476,1006,15482,1006,true,published_count_method_changes_apply
+2009,MD,Maryland,state,11698,7446,4252,11698,4252,true,published_count_method_changes_apply
+2009,ME,Maine,state,2444,2406,38,2444,38,true,published_count_method_changes_apply
+2009,MI,Michigan,state,14005,11298,2707,14005,2707,true,published_count_method_changes_apply
+2009,MN,Minnesota,state,7718,6772,946,7718,946,true,published_count_method_changes_apply
+2009,MO,Missouri,state,6959,5469,1490,6959,1490,true,published_count_method_changes_apply
+2009,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2009,MS,Mississippi,state,2797,1221,1576,2797,1576,true,published_count_method_changes_apply
+2009,MT,Montana,state,1196,833,363,1196,363,true,published_count_method_changes_apply
+2009,NC,North Carolina,state,12918,8473,4445,12918,4445,true,published_count_method_changes_apply
+2009,ND,North Dakota,state,773,765,8,773,8,true,published_count_method_changes_apply
+2009,NE,Nebraska,state,3718,3079,639,3718,639,true,published_count_method_changes_apply
+2009,NH,New Hampshire,state,1645,1406,239,1645,239,true,published_count_method_changes_apply
+2009,NJ,New Jersey,state,13169,11871,1298,13169,1298,true,published_count_method_changes_apply
+2009,NM,New Mexico,state,3475,2108,1367,3475,1367,true,published_count_method_changes_apply
+2009,NV,Nevada,state,11089,7792,3297,11089,3297,true,published_count_method_changes_apply
+2009,NY,New York,state,61067,57454,3613,61067,3613,true,published_count_method_changes_apply
+2009,OH,Ohio,state,12700,10929,1771,12700,1771,true,published_count_method_changes_apply
+2009,OK,Oklahoma,state,4838,3307,1531,4838,1531,true,published_count_method_changes_apply
+2009,OR,Oregon,state,17309,7442,9867,17309,9867,true,published_count_method_changes_apply
+2009,PA,Pennsylvania,state,15096,13819,1277,15096,1277,true,published_count_method_changes_apply
+2009,PR,Puerto Rico,territory,4070,1325,2745,4070,2745,true,published_count_method_changes_apply
+2009,RI,Rhode Island,state,1607,1556,51,1607,51,true,published_count_method_changes_apply
+2009,SC,South Carolina,state,4473,3036,1437,4473,1437,true,published_count_method_changes_apply
+2009,SD,South Dakota,state,731,667,64,731,64,true,published_count_method_changes_apply
+2009,TN,Tennessee,state,10532,7133,3399,10532,3399,true,published_count_method_changes_apply
+2009,TX,Texas,state,36761,21658,15103,36761,15103,true,published_count_method_changes_apply
+2009,US,United States (HUD reporting coverage),national,630227,403308,226919,630227,226919,true,published_count_method_changes_apply
+2009,UT,Utah,state,3795,3540,255,3795,255,true,published_count_method_changes_apply
+2009,VA,Virginia,state,8852,7284,1568,8852,1568,true,published_count_method_changes_apply
+2009,VI,Virgin Islands,territory,471,76,395,471,395,true,published_count_method_changes_apply
+2009,VT,Vermont,state,1214,1057,157,1214,157,true,published_count_method_changes_apply
+2009,WA,Washington,state,22782,16237,6545,22782,6545,true,published_count_method_changes_apply
+2009,WI,Wisconsin,state,6525,5465,1060,6525,1060,true,published_count_method_changes_apply
+2009,WV,West Virginia,state,1667,1278,389,1667,389,true,published_count_method_changes_apply
+2009,WY,Wyoming,state,515,451,64,515,64,true,published_count_method_changes_apply
+2010,AK,Alaska,state,1863,1671,192,1863,192,true,published_count_method_changes_apply
+2010,AL,Alabama,state,6046,3891,2155,6046,2155,true,published_count_method_changes_apply
+2010,AR,Arkansas,state,2762,1728,1034,2762,1034,true,published_count_method_changes_apply
+2010,AZ,Arizona,state,13711,7214,6497,13711,6497,true,published_count_method_changes_apply
+2010,CA,California,state,123480,50899,72581,123480,72581,true,published_count_method_changes_apply
+2010,CO,Colorado,state,15482,9031,6451,15482,6451,true,published_count_method_changes_apply
+2010,CT,Connecticut,state,4316,3817,499,4316,499,true,published_count_method_changes_apply
+2010,DC,District of Columbia,district,6539,6109,430,6539,430,true,published_count_method_changes_apply
+2010,DE,Delaware,state,982,930,52,982,52,true,published_count_method_changes_apply
+2010,FL,Florida,state,57551,21817,35734,57551,35734,true,published_count_method_changes_apply
+2010,GA,Georgia,state,19836,8746,11090,19836,11090,true,published_count_method_changes_apply
+2010,GU,Guam,territory,1635,182,1453,1635,1453,true,published_count_method_changes_apply
+2010,HI,Hawaii,state,5834,3535,2299,5834,2299,true,published_count_method_changes_apply
+2010,IA,Iowa,state,3014,2903,111,3014,111,true,published_count_method_changes_apply
+2010,ID,Idaho,state,2346,1564,782,2346,782,true,published_count_method_changes_apply
+2010,IL,Illinois,state,14395,12208,2187,14395,2187,true,published_count_method_changes_apply
+2010,IN,Indiana,state,6452,5233,1219,6452,1219,true,published_count_method_changes_apply
+2010,KS,Kansas,state,2024,1828,196,2024,196,true,published_count_method_changes_apply
+2010,KY,Kentucky,state,6623,5599,1024,6623,1024,true,published_count_method_changes_apply
+2010,LA,Louisiana,state,12482,4096,8386,12482,8386,true,published_count_method_changes_apply
+2010,MA,Massachusetts,state,16646,15595,1051,16646,1051,true,published_count_method_changes_apply
+2010,MD,Maryland,state,10845,6515,4330,10845,4330,true,published_count_method_changes_apply
+2010,ME,Maine,state,2379,2351,28,2379,28,true,published_count_method_changes_apply
+2010,MI,Michigan,state,13058,10219,2839,13058,2839,true,published_count_method_changes_apply
+2010,MN,Minnesota,state,7869,6730,1139,7869,1139,true,published_count_method_changes_apply
+2010,MO,Missouri,state,8122,6336,1786,8122,1786,true,published_count_method_changes_apply
+2010,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2010,MS,Mississippi,state,2743,1181,1562,2743,1562,true,published_count_method_changes_apply
+2010,MT,Montana,state,1615,1168,447,1615,447,true,published_count_method_changes_apply
+2010,NC,North Carolina,state,12191,9173,3018,12191,3018,true,published_count_method_changes_apply
+2010,ND,North Dakota,state,799,768,31,799,31,true,published_count_method_changes_apply
+2010,NE,Nebraska,state,3877,3355,522,3877,522,true,published_count_method_changes_apply
+2010,NH,New Hampshire,state,1574,1337,237,1574,237,true,published_count_method_changes_apply
+2010,NJ,New Jersey,state,13737,12083,1654,13737,1654,true,published_count_method_changes_apply
+2010,NM,New Mexico,state,3475,2108,1367,3475,1367,true,published_count_method_changes_apply
+2010,NV,Nevada,state,11205,7848,3357,11205,3357,true,published_count_method_changes_apply
+2010,NY,New York,state,65606,61467,4139,65606,4139,true,published_count_method_changes_apply
+2010,OH,Ohio,state,12569,10729,1840,12569,1840,true,published_count_method_changes_apply
+2010,OK,Oklahoma,state,5229,3315,1914,5229,1914,true,published_count_method_changes_apply
+2010,OR,Oregon,state,19492,7231,12261,19492,12261,true,published_count_method_changes_apply
+2010,PA,Pennsylvania,state,14516,13418,1098,14516,1098,true,published_count_method_changes_apply
+2010,PR,Puerto Rico,territory,4149,1404,2745,4149,2745,true,published_count_method_changes_apply
+2010,RI,Rhode Island,state,1282,1206,76,1282,76,true,published_count_method_changes_apply
+2010,SC,South Carolina,state,4473,3036,1437,4473,1437,true,published_count_method_changes_apply
+2010,SD,South Dakota,state,731,667,64,731,64,true,published_count_method_changes_apply
+2010,TN,Tennessee,state,10276,6999,3277,10276,3277,true,published_count_method_changes_apply
+2010,TX,Texas,state,35121,19191,15930,35121,15930,true,published_count_method_changes_apply
+2010,US,United States (HUD reporting coverage),national,637077,403543,233534,637077,233534,true,published_count_method_changes_apply
+2010,UT,Utah,state,3284,2722,562,3284,562,true,published_count_method_changes_apply
+2010,VA,Virginia,state,9080,7439,1641,9080,1641,true,published_count_method_changes_apply
+2010,VI,Virgin Islands,territory,487,92,395,487,395,true,published_count_method_changes_apply
+2010,VT,Vermont,state,1220,1078,142,1220,142,true,published_count_method_changes_apply
+2010,WA,Washington,state,22878,16489,6389,22878,6389,true,published_count_method_changes_apply
+2010,WI,Wisconsin,state,6333,5253,1080,6333,1080,true,published_count_method_changes_apply
+2010,WV,West Virginia,state,2264,1524,740,2264,740,true,published_count_method_changes_apply
+2010,WY,Wyoming,state,579,515,64,579,64,true,published_count_method_changes_apply
+2011,AK,Alaska,state,2128,1760,368,2128,368,true,published_count_method_changes_apply
+2011,AL,Alabama,state,5558,3749,1809,5558,1809,true,published_count_method_changes_apply
+2011,AR,Arkansas,state,3424,1802,1622,3424,1622,true,published_count_method_changes_apply
+2011,AZ,Arizona,state,10504,7302,3202,10504,3202,true,published_count_method_changes_apply
+2011,CA,California,state,125128,50691,74437,125128,74437,true,published_count_method_changes_apply
+2011,CO,Colorado,state,15116,6146,8970,15116,8970,true,published_count_method_changes_apply
+2011,CT,Connecticut,state,4456,3761,695,4456,695,true,published_count_method_changes_apply
+2011,DC,District of Columbia,district,6546,6241,305,6546,305,true,published_count_method_changes_apply
+2011,DE,Delaware,state,1035,1013,22,1035,22,true,published_count_method_changes_apply
+2011,FL,Florida,state,56687,20824,35863,56687,35863,true,published_count_method_changes_apply
+2011,GA,Georgia,state,20975,8723,12252,20975,12252,true,published_count_method_changes_apply
+2011,GU,Guam,territory,1745,204,1541,1745,1541,true,published_count_method_changes_apply
+2011,HI,Hawaii,state,6188,3632,2556,6188,2556,true,published_count_method_changes_apply
+2011,IA,Iowa,state,3134,3013,121,3134,121,true,published_count_method_changes_apply
+2011,ID,Idaho,state,2199,1585,614,2199,614,true,published_count_method_changes_apply
+2011,IL,Illinois,state,14009,11089,2920,14009,2920,true,published_count_method_changes_apply
+2011,IN,Indiana,state,6196,5550,646,6196,646,true,published_count_method_changes_apply
+2011,KS,Kansas,state,2511,2222,289,2511,289,true,published_count_method_changes_apply
+2011,KY,Kentucky,state,6034,5183,851,6034,851,true,published_count_method_changes_apply
+2011,LA,Louisiana,state,9291,3405,5886,9291,5886,true,published_count_method_changes_apply
+2011,MA,Massachusetts,state,16664,15961,703,16664,703,true,published_count_method_changes_apply
+2011,MD,Maryland,state,10208,6496,3712,10208,3712,true,published_count_method_changes_apply
+2011,ME,Maine,state,2447,2418,29,2447,29,true,published_count_method_changes_apply
+2011,MI,Michigan,state,13185,10864,2321,13185,2321,true,published_count_method_changes_apply
+2011,MN,Minnesota,state,7495,6567,928,7495,928,true,published_count_method_changes_apply
+2011,MO,Missouri,state,8989,6718,2271,8989,2271,true,published_count_method_changes_apply
+2011,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2011,MS,Mississippi,state,2306,1056,1250,2306,1250,true,published_count_method_changes_apply
+2011,MT,Montana,state,1768,1216,552,1768,552,true,published_count_method_changes_apply
+2011,NC,North Carolina,state,12896,9245,3651,12896,3651,true,published_count_method_changes_apply
+2011,ND,North Dakota,state,603,560,43,603,43,true,published_count_method_changes_apply
+2011,NE,Nebraska,state,3548,3041,507,3548,507,true,published_count_method_changes_apply
+2011,NH,New Hampshire,state,1469,1159,310,1469,310,true,published_count_method_changes_apply
+2011,NJ,New Jersey,state,14137,12830,1307,14137,1307,true,published_count_method_changes_apply
+2011,NM,New Mexico,state,3601,2753,848,3601,848,true,published_count_method_changes_apply
+2011,NV,Nevada,state,9150,4545,4605,9150,4605,true,published_count_method_changes_apply
+2011,NY,New York,state,63445,59778,3667,63445,3667,true,published_count_method_changes_apply
+2011,OH,Ohio,state,13030,11224,1806,13030,1806,true,published_count_method_changes_apply
+2011,OK,Oklahoma,state,4625,2988,1637,4625,1637,true,published_count_method_changes_apply
+2011,OR,Oregon,state,17254,7012,10242,17254,10242,true,published_count_method_changes_apply
+2011,PA,Pennsylvania,state,15096,14036,1060,15096,1060,true,published_count_method_changes_apply
+2011,PR,Puerto Rico,territory,2900,1034,1866,2900,1866,true,published_count_method_changes_apply
+2011,RI,Rhode Island,state,1070,1039,31,1070,31,true,published_count_method_changes_apply
+2011,SC,South Carolina,state,5093,2954,2139,5093,2139,true,published_count_method_changes_apply
+2011,SD,South Dakota,state,826,762,64,826,64,true,published_count_method_changes_apply
+2011,TN,Tennessee,state,9113,5915,3198,9113,3198,true,published_count_method_changes_apply
+2011,TX,Texas,state,36911,18972,17939,36911,17939,true,published_count_method_changes_apply
+2011,US,United States (HUD reporting coverage),national,623788,392316,231472,623788,231472,true,published_count_method_changes_apply
+2011,UT,Utah,state,3130,2687,443,3130,443,true,published_count_method_changes_apply
+2011,VA,Virginia,state,8816,7386,1430,8816,1430,true,published_count_method_changes_apply
+2011,VI,Virgin Islands,territory,532,154,378,532,378,true,published_count_method_changes_apply
+2011,VT,Vermont,state,1144,1021,123,1144,123,true,published_count_method_changes_apply
+2011,WA,Washington,state,20439,15075,5364,20439,5364,true,published_count_method_changes_apply
+2011,WI,Wisconsin,state,5785,5355,430,5785,430,true,published_count_method_changes_apply
+2011,WV,West Virginia,state,2211,1405,806,2211,806,true,published_count_method_changes_apply
+2011,WY,Wyoming,state,1038,195,843,1038,843,true,published_count_method_changes_apply
+2012,AK,Alaska,state,1913,1716,197,1913,197,true,published_count_method_changes_apply
+2012,AL,Alabama,state,5209,3664,1545,5209,1545,true,published_count_method_changes_apply
+2012,AR,Arkansas,state,4214,1602,2612,4214,2612,true,published_count_method_changes_apply
+2012,AZ,Arizona,state,11302,8215,3087,11302,3087,true,published_count_method_changes_apply
+2012,CA,California,state,120098,45890,74208,120098,74208,true,published_count_method_changes_apply
+2012,CO,Colorado,state,16768,7260,9508,16768,9508,true,published_count_method_changes_apply
+2012,CT,Connecticut,state,4209,3514,695,4209,695,true,published_count_method_changes_apply
+2012,DC,District of Columbia,district,6954,6275,679,6954,679,true,published_count_method_changes_apply
+2012,DE,Delaware,state,1008,986,22,1008,22,true,published_count_method_changes_apply
+2012,FL,Florida,state,55170,19832,35338,55170,35338,true,published_count_method_changes_apply
+2012,GA,Georgia,state,20516,8320,12196,20516,12196,true,published_count_method_changes_apply
+2012,GU,Guam,territory,1301,187,1114,1301,1114,true,published_count_method_changes_apply
+2012,HI,Hawaii,state,6246,3726,2520,6246,2520,true,published_count_method_changes_apply
+2012,IA,Iowa,state,2928,2780,148,2928,148,true,published_count_method_changes_apply
+2012,ID,Idaho,state,1968,1482,486,1968,486,true,published_count_method_changes_apply
+2012,IL,Illinois,state,14144,11149,2995,14144,2995,true,published_count_method_changes_apply
+2012,IN,Indiana,state,6259,5370,889,6259,889,true,published_count_method_changes_apply
+2012,KS,Kansas,state,2684,2350,334,2684,334,true,published_count_method_changes_apply
+2012,KY,Kentucky,state,5230,4319,911,5230,911,true,published_count_method_changes_apply
+2012,LA,Louisiana,state,7772,3807,3965,7772,3965,true,published_count_method_changes_apply
+2012,MA,Massachusetts,state,17501,16779,722,17501,722,true,published_count_method_changes_apply
+2012,MD,Maryland,state,9454,5942,3512,9454,3512,true,published_count_method_changes_apply
+2012,ME,Maine,state,2393,2360,33,2393,33,true,published_count_method_changes_apply
+2012,MI,Michigan,state,12592,10270,2322,12592,2322,true,published_count_method_changes_apply
+2012,MN,Minnesota,state,7744,6754,990,7744,990,true,published_count_method_changes_apply
+2012,MO,Missouri,state,10237,7893,2344,10237,2344,true,published_count_method_changes_apply
+2012,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2012,MS,Mississippi,state,2413,1042,1371,2413,1371,true,published_count_method_changes_apply
+2012,MT,Montana,state,1833,1153,680,1833,680,true,published_count_method_changes_apply
+2012,NC,North Carolina,state,13524,8809,4715,13524,4715,true,published_count_method_changes_apply
+2012,ND,North Dakota,state,688,635,53,688,53,true,published_count_method_changes_apply
+2012,NE,Nebraska,state,3789,2957,832,3789,832,true,published_count_method_changes_apply
+2012,NH,New Hampshire,state,1496,1329,167,1496,167,true,published_count_method_changes_apply
+2012,NJ,New Jersey,state,13025,11429,1596,13025,1596,true,published_count_method_changes_apply
+2012,NM,New Mexico,state,3245,2397,848,3245,848,true,published_count_method_changes_apply
+2012,NV,Nevada,state,8497,3970,4527,8497,4527,true,published_count_method_changes_apply
+2012,NY,New York,state,69566,65482,4084,69566,4084,true,published_count_method_changes_apply
+2012,OH,Ohio,state,13977,12246,1731,13977,1731,true,published_count_method_changes_apply
+2012,OK,Oklahoma,state,5032,3043,1989,5032,1989,true,published_count_method_changes_apply
+2012,OR,Oregon,state,15828,6545,9283,15828,9283,true,published_count_method_changes_apply
+2012,PA,Pennsylvania,state,14736,13660,1076,14736,1076,true,published_count_method_changes_apply
+2012,PR,Puerto Rico,territory,3212,1346,1866,3212,1866,true,published_count_method_changes_apply
+2012,RI,Rhode Island,state,1277,1249,28,1277,28,true,published_count_method_changes_apply
+2012,SC,South Carolina,state,4915,2776,2139,4915,2139,true,published_count_method_changes_apply
+2012,SD,South Dakota,state,859,795,64,859,64,true,published_count_method_changes_apply
+2012,TN,Tennessee,state,9426,5778,3648,9426,3648,true,published_count_method_changes_apply
+2012,TX,Texas,state,34052,17501,16551,34052,16551,true,published_count_method_changes_apply
+2012,US,United States (HUD reporting coverage),national,621553,390155,231398,621553,231398,true,published_count_method_changes_apply
+2012,UT,Utah,state,3527,3052,475,3527,475,true,published_count_method_changes_apply
+2012,VA,Virginia,state,8424,6995,1429,8424,1429,true,published_count_method_changes_apply
+2012,VI,Virgin Islands,territory,484,106,378,484,378,true,published_count_method_changes_apply
+2012,VT,Vermont,state,1160,937,223,1160,223,true,published_count_method_changes_apply
+2012,WA,Washington,state,20504,15027,5477,20504,5477,true,published_count_method_changes_apply
+2012,WI,Wisconsin,state,6027,5446,581,6027,581,true,published_count_method_changes_apply
+2012,WV,West Virginia,state,2410,1533,877,2410,877,true,published_count_method_changes_apply
+2012,WY,Wyoming,state,1813,475,1338,1813,1338,true,published_count_method_changes_apply
+2013,AK,Alaska,state,1946,1741,205,1946,205,true,published_count_method_changes_apply
+2013,AL,Alabama,state,4689,3246,1443,4689,1443,true,published_count_method_changes_apply
+2013,AR,Arkansas,state,3812,1664,2148,3812,2148,true,published_count_method_changes_apply
+2013,AZ,Arizona,state,10562,7431,3131,10562,3131,true,published_count_method_changes_apply
+2013,CA,California,state,118552,45554,72998,118552,72998,true,published_count_method_changes_apply
+2013,CO,Colorado,state,9754,7591,2163,9754,2163,true,published_count_method_changes_apply
+2013,CT,Connecticut,state,4448,3529,919,4448,919,true,published_count_method_changes_apply
+2013,DC,District of Columbia,district,6865,6353,512,6865,512,true,published_count_method_changes_apply
+2013,DE,Delaware,state,946,936,10,946,10,true,published_count_method_changes_apply
+2013,FL,Florida,state,47862,19670,28192,47862,28192,true,published_count_method_changes_apply
+2013,GA,Georgia,state,16971,8510,8461,16971,8461,true,published_count_method_changes_apply
+2013,GU,Guam,territory,1271,128,1143,1271,1143,true,published_count_method_changes_apply
+2013,HI,Hawaii,state,6335,3745,2590,6335,2590,true,published_count_method_changes_apply
+2013,IA,Iowa,state,3084,2950,134,3084,134,true,published_count_method_changes_apply
+2013,ID,Idaho,state,1781,1404,377,1781,377,true,published_count_method_changes_apply
+2013,IL,Illinois,state,13425,11229,2196,13425,2196,true,published_count_method_changes_apply
+2013,IN,Indiana,state,6096,5396,700,6096,700,true,published_count_method_changes_apply
+2013,KS,Kansas,state,2693,2382,311,2693,311,true,published_count_method_changes_apply
+2013,KY,Kentucky,state,5245,4491,754,5245,754,true,published_count_method_changes_apply
+2013,LA,Louisiana,state,5226,3651,1575,5226,1575,true,published_count_method_changes_apply
+2013,MA,Massachusetts,state,19029,18179,850,19029,850,true,published_count_method_changes_apply
+2013,MD,Maryland,state,8205,6283,1922,8205,1922,true,published_count_method_changes_apply
+2013,ME,Maine,state,3016,2954,62,3016,62,true,published_count_method_changes_apply
+2013,MI,Michigan,state,11527,9339,2188,11527,2188,true,published_count_method_changes_apply
+2013,MN,Minnesota,state,8214,7299,915,8214,915,true,published_count_method_changes_apply
+2013,MO,Missouri,state,8581,6501,2080,8581,2080,true,published_count_method_changes_apply
+2013,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2013,MS,Mississippi,state,2403,1083,1320,2403,1320,true,published_count_method_changes_apply
+2013,MT,Montana,state,1878,1094,784,1878,784,true,published_count_method_changes_apply
+2013,NC,North Carolina,state,12168,9013,3155,12168,3155,true,published_count_method_changes_apply
+2013,ND,North Dakota,state,2069,674,1395,2069,1395,true,published_count_method_changes_apply
+2013,NE,Nebraska,state,3145,2972,173,3145,173,true,published_count_method_changes_apply
+2013,NH,New Hampshire,state,1447,1245,202,1447,202,true,published_count_method_changes_apply
+2013,NJ,New Jersey,state,12002,10603,1399,12002,1399,true,published_count_method_changes_apply
+2013,NM,New Mexico,state,2819,2391,428,2819,428,true,published_count_method_changes_apply
+2013,NV,Nevada,state,7039,3698,3341,7039,3341,true,published_count_method_changes_apply
+2013,NY,New York,state,77430,73273,4157,77430,4157,true,published_count_method_changes_apply
+2013,OH,Ohio,state,12325,10987,1338,12325,1338,true,published_count_method_changes_apply
+2013,OK,Oklahoma,state,4408,3262,1146,4408,1146,true,published_count_method_changes_apply
+2013,OR,Oregon,state,13822,6432,7390,13822,7390,true,published_count_method_changes_apply
+2013,PA,Pennsylvania,state,15086,13727,1359,15086,1359,true,published_count_method_changes_apply
+2013,PR,Puerto Rico,territory,4128,1402,2726,4128,2726,true,published_count_method_changes_apply
+2013,RI,Rhode Island,state,1384,1267,117,1384,117,true,published_count_method_changes_apply
+2013,SC,South Carolina,state,6544,3411,3133,6544,3133,true,published_count_method_changes_apply
+2013,SD,South Dakota,state,1094,755,339,1094,339,true,published_count_method_changes_apply
+2013,TN,Tennessee,state,9528,6321,3207,9528,3207,true,published_count_method_changes_apply
+2013,TX,Texas,state,29615,17525,12090,29615,12090,true,published_count_method_changes_apply
+2013,US,United States (HUD reporting coverage),national,590364,394698,195666,590364,195666,true,published_count_method_changes_apply
+2013,UT,Utah,state,3277,2859,418,3277,418,true,published_count_method_changes_apply
+2013,VA,Virginia,state,7625,6603,1022,7625,1022,true,published_count_method_changes_apply
+2013,VI,Virgin Islands,territory,482,119,363,482,363,true,published_count_method_changes_apply
+2013,VT,Vermont,state,1454,1270,184,1454,184,true,published_count_method_changes_apply
+2013,WA,Washington,state,17760,12707,5053,17760,5053,true,published_count_method_changes_apply
+2013,WI,Wisconsin,state,6104,5736,368,6104,368,true,published_count_method_changes_apply
+2013,WV,West Virginia,state,2240,1612,628,2240,628,true,published_count_method_changes_apply
+2013,WY,Wyoming,state,953,501,452,953,452,true,published_count_method_changes_apply
+2014,AK,Alaska,state,1784,1639,145,1784,145,true,published_count_method_changes_apply
+2014,AL,Alabama,state,4561,3518,1043,4561,1043,true,published_count_method_changes_apply
+2014,AR,Arkansas,state,2936,1503,1433,2936,1433,true,published_count_method_changes_apply
+2014,AZ,Arizona,state,10495,7926,2569,10495,2569,true,published_count_method_changes_apply
+2014,CA,California,state,113952,42515,71437,113952,71437,true,published_count_method_changes_apply
+2014,CO,Colorado,state,10028,8083,1945,10028,1945,true,published_count_method_changes_apply
+2014,CT,Connecticut,state,4450,3531,919,4450,919,true,published_count_method_changes_apply
+2014,DC,District of Columbia,district,7748,7352,396,7748,396,true,published_count_method_changes_apply
+2014,DE,Delaware,state,901,864,37,901,37,true,published_count_method_changes_apply
+2014,FL,Florida,state,41542,19851,21691,41542,21691,true,published_count_method_changes_apply
+2014,GA,Georgia,state,16521,8214,8307,16521,8307,true,published_count_method_changes_apply
+2014,GU,Guam,territory,1356,126,1230,1356,1230,true,published_count_method_changes_apply
+2014,HI,Hawaii,state,6918,3813,3105,6918,3105,true,published_count_method_changes_apply
+2014,IA,Iowa,state,3122,2926,196,3122,196,true,published_count_method_changes_apply
+2014,ID,Idaho,state,2104,1468,636,2104,636,true,published_count_method_changes_apply
+2014,IL,Illinois,state,13107,11409,1698,13107,1698,true,published_count_method_changes_apply
+2014,IN,Indiana,state,5971,5568,403,5971,403,true,published_count_method_changes_apply
+2014,KS,Kansas,state,2783,2534,249,2783,249,true,published_count_method_changes_apply
+2014,KY,Kentucky,state,5089,4258,831,5089,831,true,published_count_method_changes_apply
+2014,LA,Louisiana,state,4606,3503,1103,4606,1103,true,published_count_method_changes_apply
+2014,MA,Massachusetts,state,21237,20478,759,21237,759,true,published_count_method_changes_apply
+2014,MD,Maryland,state,7856,6267,1589,7856,1589,true,published_count_method_changes_apply
+2014,ME,Maine,state,2726,2633,93,2726,93,true,published_count_method_changes_apply
+2014,MI,Michigan,state,12227,10075,2152,12227,2152,true,published_count_method_changes_apply
+2014,MN,Minnesota,state,8377,7582,795,8377,795,true,published_count_method_changes_apply
+2014,MO,Missouri,state,7282,6309,973,7282,973,true,published_count_method_changes_apply
+2014,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2014,MS,Mississippi,state,2226,1405,821,2226,821,true,published_count_method_changes_apply
+2014,MT,Montana,state,1745,911,834,1745,834,true,published_count_method_changes_apply
+2014,NC,North Carolina,state,11491,8874,2617,11491,2617,true,published_count_method_changes_apply
+2014,ND,North Dakota,state,1258,794,464,1258,464,true,published_count_method_changes_apply
+2014,NE,Nebraska,state,3026,2917,109,3026,109,true,published_count_method_changes_apply
+2014,NH,New Hampshire,state,1376,1243,133,1376,133,true,published_count_method_changes_apply
+2014,NJ,New Jersey,state,11671,10736,935,11671,935,true,published_count_method_changes_apply
+2014,NM,New Mexico,state,2746,2318,428,2746,428,true,published_count_method_changes_apply
+2014,NV,Nevada,state,8582,4797,3785,8582,3785,true,published_count_method_changes_apply
+2014,NY,New York,state,80590,76487,4103,80590,4103,true,published_count_method_changes_apply
+2014,OH,Ohio,state,11823,10720,1103,11823,1103,true,published_count_method_changes_apply
+2014,OK,Oklahoma,state,4191,3259,932,4191,932,true,published_count_method_changes_apply
+2014,OR,Oregon,state,12164,6101,6063,12164,6063,true,published_count_method_changes_apply
+2014,PA,Pennsylvania,state,15333,14301,1032,15333,1032,true,published_count_method_changes_apply
+2014,PR,Puerto Rico,territory,4132,1406,2726,4132,2726,true,published_count_method_changes_apply
+2014,RI,Rhode Island,state,1190,1170,20,1190,20,true,published_count_method_changes_apply
+2014,SC,South Carolina,state,5057,3249,1808,5057,1808,true,published_count_method_changes_apply
+2014,SD,South Dakota,state,885,830,55,885,55,true,published_count_method_changes_apply
+2014,TN,Tennessee,state,9415,6383,3032,9415,3032,true,published_count_method_changes_apply
+2014,TX,Texas,state,28495,18228,10267,28495,10267,true,published_count_method_changes_apply
+2014,US,United States (HUD reporting coverage),national,576450,401051,175399,576450,175399,true,published_count_method_changes_apply
+2014,UT,Utah,state,3081,2768,313,3081,313,true,published_count_method_changes_apply
+2014,VA,Virginia,state,7020,6330,690,7020,690,true,published_count_method_changes_apply
+2014,VI,Virgin Islands,territory,448,85,363,448,363,true,published_count_method_changes_apply
+2014,VT,Vermont,state,1559,1396,163,1559,163,true,published_count_method_changes_apply
+2014,WA,Washington,state,18442,12540,5902,18442,5902,true,published_count_method_changes_apply
+2014,WI,Wisconsin,state,6055,5712,343,6055,343,true,published_count_method_changes_apply
+2014,WV,West Virginia,state,2013,1583,430,2013,430,true,published_count_method_changes_apply
+2014,WY,Wyoming,state,757,563,194,757,194,true,published_count_method_changes_apply
+2015,AK,Alaska,state,1956,1639,317,1956,317,true,published_count_method_changes_apply
+2015,AL,Alabama,state,3970,2943,1027,3970,1027,true,published_count_method_changes_apply
+2015,AR,Arkansas,state,2560,1678,882,2560,882,true,published_count_method_changes_apply
+2015,AZ,Arizona,state,9896,6939,2957,9896,2957,true,published_count_method_changes_apply
+2015,CA,California,state,115738,42039,73699,115738,73699,true,published_count_method_changes_apply
+2015,CO,Colorado,state,9953,7134,2819,9953,2819,true,published_count_method_changes_apply
+2015,CT,Connecticut,state,4047,3421,626,4047,626,true,published_count_method_changes_apply
+2015,DC,District of Columbia,district,7298,6754,544,7298,544,true,published_count_method_changes_apply
+2015,DE,Delaware,state,953,916,37,953,37,true,published_count_method_changes_apply
+2015,FL,Florida,state,35900,18883,17017,35900,17017,true,published_count_method_changes_apply
+2015,GA,Georgia,state,13790,7987,5803,13790,5803,true,published_count_method_changes_apply
+2015,GU,Guam,territory,1280,87,1193,1280,1193,true,published_count_method_changes_apply
+2015,HI,Hawaii,state,7620,3777,3843,7620,3843,true,published_count_method_changes_apply
+2015,IA,Iowa,state,3081,2878,203,3081,203,true,published_count_method_changes_apply
+2015,ID,Idaho,state,1966,1497,469,1966,469,true,published_count_method_changes_apply
+2015,IL,Illinois,state,13177,10463,2714,13177,2714,true,published_count_method_changes_apply
+2015,IN,Indiana,state,5863,5280,583,5863,583,true,published_count_method_changes_apply
+2015,KS,Kansas,state,2588,2283,305,2588,305,true,published_count_method_changes_apply
+2015,KY,Kentucky,state,4538,3796,742,4538,742,true,published_count_method_changes_apply
+2015,LA,Louisiana,state,4081,2890,1191,4081,1191,true,published_count_method_changes_apply
+2015,MA,Massachusetts,state,21135,20542,593,21135,593,true,published_count_method_changes_apply
+2015,MD,Maryland,state,8390,6594,1796,8390,1796,true,published_count_method_changes_apply
+2015,ME,Maine,state,2372,2313,59,2372,59,true,published_count_method_changes_apply
+2015,MI,Michigan,state,10516,9444,1072,10516,1072,true,published_count_method_changes_apply
+2015,MN,Minnesota,state,7546,6705,841,7546,841,true,published_count_method_changes_apply
+2015,MO,Missouri,state,6482,5411,1071,6482,1071,true,published_count_method_changes_apply
+2015,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2015,MS,Mississippi,state,1983,1141,842,1983,842,true,published_count_method_changes_apply
+2015,MT,Montana,state,1709,837,872,1709,872,true,published_count_method_changes_apply
+2015,NC,North Carolina,state,10685,8260,2425,10685,2425,true,published_count_method_changes_apply
+2015,ND,North Dakota,state,1305,819,486,1305,486,true,published_count_method_changes_apply
+2015,NE,Nebraska,state,2744,2621,123,2744,123,true,published_count_method_changes_apply
+2015,NH,New Hampshire,state,1445,1313,132,1445,132,true,published_count_method_changes_apply
+2015,NJ,New Jersey,state,10098,9124,974,10098,974,true,published_count_method_changes_apply
+2015,NM,New Mexico,state,2629,2175,454,2629,454,true,published_count_method_changes_apply
+2015,NV,Nevada,state,8743,4528,4215,8743,4215,true,published_count_method_changes_apply
+2015,NY,New York,state,88250,84228,4022,88250,4022,true,published_count_method_changes_apply
+2015,OH,Ohio,state,11182,10083,1099,11182,1099,true,published_count_method_changes_apply
+2015,OK,Oklahoma,state,3777,2999,778,3777,778,true,published_count_method_changes_apply
+2015,OR,Oregon,state,13226,5831,7395,13226,7395,true,published_count_method_changes_apply
+2015,PA,Pennsylvania,state,15421,13993,1428,15421,1428,true,published_count_method_changes_apply
+2015,PR,Puerto Rico,territory,4518,1421,3097,4518,3097,true,published_count_method_changes_apply
+2015,RI,Rhode Island,state,1111,1075,36,1111,36,true,published_count_method_changes_apply
+2015,SC,South Carolina,state,5354,3458,1896,5354,1896,true,published_count_method_changes_apply
+2015,SD,South Dakota,state,1036,900,136,1036,136,true,published_count_method_changes_apply
+2015,TN,Tennessee,state,9123,5879,3244,9123,3244,true,published_count_method_changes_apply
+2015,TX,Texas,state,23678,16192,7486,23678,7486,true,published_count_method_changes_apply
+2015,US,United States (HUD reporting coverage),national,564708,391440,173268,564708,173268,true,published_count_method_changes_apply
+2015,UT,Utah,state,3025,2799,226,3025,226,true,published_count_method_changes_apply
+2015,VA,Virginia,state,7001,6190,811,7001,811,true,published_count_method_changes_apply
+2015,VI,Virgin Islands,territory,337,85,252,337,252,true,published_count_method_changes_apply
+2015,VT,Vermont,state,1523,1373,150,1523,150,true,published_count_method_changes_apply
+2015,WA,Washington,state,19419,12298,7121,19419,7121,true,published_count_method_changes_apply
+2015,WI,Wisconsin,state,6057,5615,442,6057,442,true,published_count_method_changes_apply
+2015,WV,West Virginia,state,1835,1403,432,1835,432,true,published_count_method_changes_apply
+2015,WY,Wyoming,state,798,507,291,798,291,true,published_count_method_changes_apply
+2016,AK,Alaska,state,1940,1498,442,1940,442,true,published_count_method_changes_apply
+2016,AL,Alabama,state,4111,2893,1218,4111,1218,true,published_count_method_changes_apply
+2016,AR,Arkansas,state,2463,1616,847,2463,847,true,published_count_method_changes_apply
+2016,AZ,Arizona,state,9707,6463,3244,9707,3244,true,published_count_method_changes_apply
+2016,CA,California,state,118142,39752,78390,118142,78390,true,published_count_method_changes_apply
+2016,CO,Colorado,state,10550,7611,2939,10550,2939,true,published_count_method_changes_apply
+2016,CT,Connecticut,state,3902,3229,673,3902,673,true,published_count_method_changes_apply
+2016,DC,District of Columbia,district,8350,8032,318,8350,318,true,published_count_method_changes_apply
+2016,DE,Delaware,state,1070,1019,51,1070,51,true,published_count_method_changes_apply
+2016,FL,Florida,state,33559,18198,15361,33559,15361,true,published_count_method_changes_apply
+2016,GA,Georgia,state,12909,7543,5366,12909,5366,true,published_count_method_changes_apply
+2016,GU,Guam,territory,1085,112,973,1085,973,true,published_count_method_changes_apply
+2016,HI,Hawaii,state,7921,3613,4308,7921,4308,true,published_count_method_changes_apply
+2016,IA,Iowa,state,3064,2921,143,3064,143,true,published_count_method_changes_apply
+2016,ID,Idaho,state,2247,1509,738,2247,738,true,published_count_method_changes_apply
+2016,IL,Illinois,state,11590,9736,1854,11590,1854,true,published_count_method_changes_apply
+2016,IN,Indiana,state,5798,5107,691,5798,691,true,published_count_method_changes_apply
+2016,KS,Kansas,state,2255,1973,282,2255,282,true,published_count_method_changes_apply
+2016,KY,Kentucky,state,4237,3531,706,4237,706,true,published_count_method_changes_apply
+2016,LA,Louisiana,state,3994,2853,1141,3994,1141,true,published_count_method_changes_apply
+2016,MA,Massachusetts,state,19608,18848,760,19608,760,true,published_count_method_changes_apply
+2016,MD,Maryland,state,7689,6161,1528,7689,1528,true,published_count_method_changes_apply
+2016,ME,Maine,state,2241,2121,120,2241,120,true,published_count_method_changes_apply
+2016,MI,Michigan,state,9316,8356,960,9316,960,true,published_count_method_changes_apply
+2016,MN,Minnesota,state,7341,6452,889,7341,889,true,published_count_method_changes_apply
+2016,MO,Missouri,state,6194,4978,1216,6194,1216,true,published_count_method_changes_apply
+2016,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2016,MS,Mississippi,state,1738,889,849,1738,849,true,published_count_method_changes_apply
+2016,MT,Montana,state,1418,788,630,1418,630,true,published_count_method_changes_apply
+2016,NC,North Carolina,state,9559,7250,2309,9559,2309,true,published_count_method_changes_apply
+2016,ND,North Dakota,state,923,707,216,923,216,true,published_count_method_changes_apply
+2016,NE,Nebraska,state,2754,2653,101,2754,101,true,published_count_method_changes_apply
+2016,NH,New Hampshire,state,1366,1223,143,1366,143,true,published_count_method_changes_apply
+2016,NJ,New Jersey,state,8895,7461,1434,8895,1434,true,published_count_method_changes_apply
+2016,NM,New Mexico,state,2263,1809,454,2263,454,true,published_count_method_changes_apply
+2016,NV,Nevada,state,7398,3471,3927,7398,3927,true,published_count_method_changes_apply
+2016,NY,New York,state,86352,82761,3591,86352,3591,true,published_count_method_changes_apply
+2016,OH,Ohio,state,10404,9266,1138,10404,1138,true,published_count_method_changes_apply
+2016,OK,Oklahoma,state,4107,3087,1020,4107,1020,true,published_count_method_changes_apply
+2016,OR,Oregon,state,13238,5236,8002,13238,8002,true,published_count_method_changes_apply
+2016,PA,Pennsylvania,state,15339,13664,1675,15339,1675,true,published_count_method_changes_apply
+2016,PR,Puerto Rico,territory,4418,1321,3097,4418,3097,true,published_count_method_changes_apply
+2016,RI,Rhode Island,state,1160,1123,37,1160,37,true,published_count_method_changes_apply
+2016,SC,South Carolina,state,5051,3361,1690,5051,1690,true,published_count_method_changes_apply
+2016,SD,South Dakota,state,1072,887,185,1072,185,true,published_count_method_changes_apply
+2016,TN,Tennessee,state,8779,5773,3006,8779,3006,true,published_count_method_changes_apply
+2016,TX,Texas,state,23122,16214,6908,23122,6908,true,published_count_method_changes_apply
+2016,US,United States (HUD reporting coverage),national,549928,373571,176357,549928,176357,true,published_count_method_changes_apply
+2016,UT,Utah,state,2807,2571,236,2807,236,true,published_count_method_changes_apply
+2016,VA,Virginia,state,6268,5502,766,6268,766,true,published_count_method_changes_apply
+2016,VI,Virgin Islands,territory,341,89,252,341,252,true,published_count_method_changes_apply
+2016,VT,Vermont,state,1117,961,156,1117,156,true,published_count_method_changes_apply
+2016,WA,Washington,state,20827,12361,8466,20827,8466,true,published_count_method_changes_apply
+2016,WI,Wisconsin,state,5685,5275,410,5685,410,true,published_count_method_changes_apply
+2016,WV,West Virginia,state,1387,1252,135,1387,135,true,published_count_method_changes_apply
+2016,WY,Wyoming,state,857,491,366,857,366,true,published_count_method_changes_apply
+2017,AK,Alaska,state,1845,1551,294,1845,294,true,published_count_method_changes_apply
+2017,AL,Alabama,state,3793,2656,1137,3793,1137,true,published_count_method_changes_apply
+2017,AR,Arkansas,state,2467,1273,1194,2467,1194,true,published_count_method_changes_apply
+2017,AZ,Arizona,state,8947,5781,3166,8947,3166,true,published_count_method_changes_apply
+2017,CA,California,state,131532,42636,88896,131532,88896,true,published_count_method_changes_apply
+2017,CO,Colorado,state,10940,7081,3859,10940,3859,true,published_count_method_changes_apply
+2017,CT,Connecticut,state,3388,2972,416,3388,416,true,published_count_method_changes_apply
+2017,DC,District of Columbia,district,7473,6576,897,7473,897,true,published_count_method_changes_apply
+2017,DE,Delaware,state,994,936,58,994,58,true,published_count_method_changes_apply
+2017,FL,Florida,state,32190,17111,15079,32190,15079,true,published_count_method_changes_apply
+2017,GA,Georgia,state,10174,6651,3523,10174,3523,true,published_count_method_changes_apply
+2017,GU,Guam,territory,852,87,765,852,765,true,published_count_method_changes_apply
+2017,HI,Hawaii,state,7220,3420,3800,7220,3800,true,published_count_method_changes_apply
+2017,IA,Iowa,state,2756,2652,104,2756,104,true,published_count_method_changes_apply
+2017,ID,Idaho,state,2037,1398,639,2037,639,true,published_count_method_changes_apply
+2017,IL,Illinois,state,10798,8541,2257,10798,2257,true,published_count_method_changes_apply
+2017,IN,Indiana,state,5438,4869,569,5438,569,true,published_count_method_changes_apply
+2017,KS,Kansas,state,2287,1942,345,2287,345,true,published_count_method_changes_apply
+2017,KY,Kentucky,state,4025,3298,727,4025,727,true,published_count_method_changes_apply
+2017,LA,Louisiana,state,3305,2330,975,3305,975,true,published_count_method_changes_apply
+2017,MA,Massachusetts,state,17565,16574,991,17565,991,true,published_count_method_changes_apply
+2017,MD,Maryland,state,7247,5511,1736,7247,1736,true,published_count_method_changes_apply
+2017,ME,Maine,state,2280,2100,180,2280,180,true,published_count_method_changes_apply
+2017,MI,Michigan,state,9051,8028,1023,9051,1023,true,published_count_method_changes_apply
+2017,MN,Minnesota,state,7668,6560,1108,7668,1108,true,published_count_method_changes_apply
+2017,MO,Missouri,state,6037,4885,1152,6037,1152,true,published_count_method_changes_apply
+2017,MP,Northern Mariana Islands,territory,672,24,648,672,648,true,published_count_method_changes_apply
+2017,MS,Mississippi,state,1472,753,719,1472,719,true,published_count_method_changes_apply
+2017,MT,Montana,state,1529,985,544,1529,544,true,published_count_method_changes_apply
+2017,NC,North Carolina,state,8962,6511,2451,8962,2451,true,published_count_method_changes_apply
+2017,ND,North Dakota,state,1089,758,331,1089,331,true,published_count_method_changes_apply
+2017,NE,Nebraska,state,2501,2381,120,2501,120,true,published_count_method_changes_apply
+2017,NH,New Hampshire,state,1456,1282,174,1456,174,true,published_count_method_changes_apply
+2017,NJ,New Jersey,state,8536,7122,1414,8536,1414,true,published_count_method_changes_apply
+2017,NM,New Mexico,state,2482,1686,796,2482,796,true,published_count_method_changes_apply
+2017,NV,Nevada,state,7833,3255,4578,7833,4578,true,published_count_method_changes_apply
+2017,NY,New York,state,89503,84948,4555,89503,4555,true,published_count_method_changes_apply
+2017,OH,Ohio,state,10095,8786,1309,10095,1309,true,published_count_method_changes_apply
+2017,OK,Oklahoma,state,4199,3084,1115,4199,1115,true,published_count_method_changes_apply
+2017,OR,Oregon,state,13953,5986,7967,13953,7967,true,published_count_method_changes_apply
+2017,PA,Pennsylvania,state,14138,12340,1798,14138,1798,true,published_count_method_changes_apply
+2017,PR,Puerto Rico,territory,3525,1013,2512,3525,2512,true,published_count_method_changes_apply
+2017,RI,Rhode Island,state,1180,1111,69,1180,69,true,published_count_method_changes_apply
+2017,SC,South Carolina,state,3916,2415,1501,3916,1501,true,published_count_method_changes_apply
+2017,SD,South Dakota,state,943,772,171,943,171,true,published_count_method_changes_apply
+2017,TN,Tennessee,state,8309,5544,2765,8309,2765,true,published_count_method_changes_apply
+2017,TX,Texas,state,23548,15055,8493,23548,8493,true,published_count_method_changes_apply
+2017,US,United States (HUD reporting coverage),national,550996,360867,190129,550996,190129,true,published_count_method_changes_apply
+2017,UT,Utah,state,2852,2574,278,2852,278,true,published_count_method_changes_apply
+2017,VA,Virginia,state,6067,5059,1008,6067,1008,true,published_count_method_changes_apply
+2017,VI,Virgin Islands,territory,381,74,307,381,307,true,published_count_method_changes_apply
+2017,VT,Vermont,state,1225,1091,134,1225,134,true,published_count_method_changes_apply
+2017,WA,Washington,state,21112,12521,8591,21112,8591,true,published_count_method_changes_apply
+2017,WI,Wisconsin,state,5027,4687,340,5027,340,true,published_count_method_changes_apply
+2017,WV,West Virginia,state,1309,1121,188,1309,188,true,published_count_method_changes_apply
+2017,WY,Wyoming,state,873,510,363,873,363,true,published_count_method_changes_apply
+2018,AK,Alaska,state,2016,1707,309,2016,309,true,published_count_method_changes_apply
+2018,AL,Alabama,state,3434,2424,1010,3434,1010,true,published_count_method_changes_apply
+2018,AR,Arkansas,state,2712,1455,1257,2712,1257,true,published_count_method_changes_apply
+2018,AZ,Arizona,state,9865,5799,4066,9865,4066,true,published_count_method_changes_apply
+2018,CA,California,state,129972,40429,89543,129972,89543,true,published_count_method_changes_apply
+2018,CO,Colorado,state,10857,6528,4329,10857,4329,true,published_count_method_changes_apply
+2018,CT,Connecticut,state,3976,3395,581,3976,581,true,published_count_method_changes_apply
+2018,DC,District of Columbia,district,6904,6304,600,6904,600,true,published_count_method_changes_apply
+2018,DE,Delaware,state,1082,989,93,1082,93,true,published_count_method_changes_apply
+2018,FL,Florida,state,31030,17637,13393,31030,13393,true,published_count_method_changes_apply
+2018,GA,Georgia,state,9499,5900,3599,9499,3599,true,published_count_method_changes_apply
+2018,GU,Guam,territory,854,127,727,854,727,true,published_count_method_changes_apply
+2018,HI,Hawaii,state,6530,3055,3475,6530,3475,true,published_count_method_changes_apply
+2018,IA,Iowa,state,2749,2508,241,2749,241,true,published_count_method_changes_apply
+2018,ID,Idaho,state,2012,1289,723,2012,723,true,published_count_method_changes_apply
+2018,IL,Illinois,state,10643,8701,1942,10643,1942,true,published_count_method_changes_apply
+2018,IN,Indiana,state,5258,4679,579,5258,579,true,published_count_method_changes_apply
+2018,KS,Kansas,state,2216,1859,357,2216,357,true,published_count_method_changes_apply
+2018,KY,Kentucky,state,3688,2820,868,3688,868,true,published_count_method_changes_apply
+2018,LA,Louisiana,state,3059,1994,1065,3059,1065,true,published_count_method_changes_apply
+2018,MA,Massachusetts,state,20068,19083,985,20068,985,true,published_count_method_changes_apply
+2018,MD,Maryland,state,7144,5380,1764,7144,1764,true,published_count_method_changes_apply
+2018,ME,Maine,state,2516,2418,98,2516,98,true,published_count_method_changes_apply
+2018,MI,Michigan,state,8351,7452,899,8351,899,true,published_count_method_changes_apply
+2018,MN,Minnesota,state,7243,6122,1121,7243,1121,true,published_count_method_changes_apply
+2018,MO,Missouri,state,5883,4669,1214,5883,1214,true,published_count_method_changes_apply
+2018,MP,Northern Mariana Islands,territory,1044,22,1022,1044,1022,true,published_count_method_changes_apply
+2018,MS,Mississippi,state,1352,731,621,1352,621,true,published_count_method_changes_apply
+2018,MT,Montana,state,1405,1032,373,1405,373,true,published_count_method_changes_apply
+2018,NC,North Carolina,state,9268,6818,2450,9268,2450,true,published_count_method_changes_apply
+2018,ND,North Dakota,state,542,494,48,542,48,true,published_count_method_changes_apply
+2018,NE,Nebraska,state,2421,2277,144,2421,144,true,published_count_method_changes_apply
+2018,NH,New Hampshire,state,1450,1296,154,1450,154,true,published_count_method_changes_apply
+2018,NJ,New Jersey,state,9398,7775,1623,9398,1623,true,published_count_method_changes_apply
+2018,NM,New Mexico,state,2551,1755,796,2551,796,true,published_count_method_changes_apply
+2018,NV,Nevada,state,7544,3305,4239,7544,4239,true,published_count_method_changes_apply
+2018,NY,New York,state,91897,87603,4294,91897,4294,true,published_count_method_changes_apply
+2018,OH,Ohio,state,10249,8934,1315,10249,1315,true,published_count_method_changes_apply
+2018,OK,Oklahoma,state,3871,2680,1191,3871,1191,true,published_count_method_changes_apply
+2018,OR,Oregon,state,14476,5551,8925,14476,8925,true,published_count_method_changes_apply
+2018,PA,Pennsylvania,state,13512,11768,1744,13512,1744,true,published_count_method_changes_apply
+2018,PR,Puerto Rico,territory,3182,670,2512,3182,2512,true,published_count_method_changes_apply
+2018,RI,Rhode Island,state,1101,1050,51,1101,51,true,published_count_method_changes_apply
+2018,SC,South Carolina,state,3933,2589,1344,3933,1344,true,published_count_method_changes_apply
+2018,SD,South Dakota,state,1159,874,285,1159,285,true,published_count_method_changes_apply
+2018,TN,Tennessee,state,7883,5028,2855,7883,2855,true,published_count_method_changes_apply
+2018,TX,Texas,state,25310,14776,10534,25310,10534,true,published_count_method_changes_apply
+2018,US,United States (HUD reporting coverage),national,552830,358363,194467,552830,194467,true,published_count_method_changes_apply
+2018,UT,Utah,state,2876,2456,420,2876,420,true,published_count_method_changes_apply
+2018,VA,Virginia,state,5975,5060,915,5975,915,true,published_count_method_changes_apply
+2018,VI,Virgin Islands,territory,486,179,307,486,307,true,published_count_method_changes_apply
+2018,VT,Vermont,state,1291,1209,82,1291,82,true,published_count_method_changes_apply
+2018,WA,Washington,state,22304,11683,10621,22304,10621,true,published_count_method_changes_apply
+2018,WI,Wisconsin,state,4907,4525,382,4907,382,true,published_count_method_changes_apply
+2018,WV,West Virginia,state,1243,1060,183,1243,183,true,published_count_method_changes_apply
+2018,WY,Wyoming,state,639,440,199,639,199,true,published_count_method_changes_apply
+2019,AK,Alaska,state,1907,1634,273,1907,273,true,published_count_method_changes_apply
+2019,AL,Alabama,state,3261,2070,1191,3261,1191,true,published_count_method_changes_apply
+2019,AR,Arkansas,state,2717,1302,1415,2717,1415,true,published_count_method_changes_apply
+2019,AZ,Arizona,state,10007,5475,4532,10007,4532,true,published_count_method_changes_apply
+2019,CA,California,state,151278,42846,108432,151278,108432,true,published_count_method_changes_apply
+2019,CO,Colorado,state,9619,7431,2188,9619,2188,true,published_count_method_changes_apply
+2019,CT,Connecticut,state,3033,2577,456,3033,456,true,published_count_method_changes_apply
+2019,DC,District of Columbia,district,6521,5913,608,6521,608,true,published_count_method_changes_apply
+2019,DE,Delaware,state,921,826,95,921,95,true,published_count_method_changes_apply
+2019,FL,Florida,state,28328,15852,12476,28328,12476,true,published_count_method_changes_apply
+2019,GA,Georgia,state,10443,6563,3880,10443,3880,true,published_count_method_changes_apply
+2019,GU,Guam,territory,875,111,764,875,764,true,published_count_method_changes_apply
+2019,HI,Hawaii,state,6412,2772,3640,6412,3640,true,published_count_method_changes_apply
+2019,IA,Iowa,state,2315,2127,188,2315,188,true,published_count_method_changes_apply
+2019,ID,Idaho,state,2315,1330,985,2315,985,true,published_count_method_changes_apply
+2019,IL,Illinois,state,10199,8310,1889,10199,1889,true,published_count_method_changes_apply
+2019,IN,Indiana,state,5471,4829,642,5471,642,true,published_count_method_changes_apply
+2019,KS,Kansas,state,2381,1906,475,2381,475,true,published_count_method_changes_apply
+2019,KY,Kentucky,state,4079,3300,779,4079,779,true,published_count_method_changes_apply
+2019,LA,Louisiana,state,2941,1967,974,2941,974,true,published_count_method_changes_apply
+2019,MA,Massachusetts,state,18471,17642,829,18471,829,true,published_count_method_changes_apply
+2019,MD,Maryland,state,6561,5213,1348,6561,1348,true,published_count_method_changes_apply
+2019,ME,Maine,state,2106,2011,95,2106,95,true,published_count_method_changes_apply
+2019,MI,Michigan,state,8575,7913,662,8575,662,true,published_count_method_changes_apply
+2019,MN,Minnesota,state,7977,6324,1653,7977,1653,true,published_count_method_changes_apply
+2019,MO,Missouri,state,6179,5203,976,6179,976,true,published_count_method_changes_apply
+2019,MP,Northern Mariana Islands,territory,1807,20,1787,1807,1787,true,published_count_method_changes_apply
+2019,MS,Mississippi,state,1184,698,486,1184,486,true,published_count_method_changes_apply
+2019,MT,Montana,state,1357,1012,345,1357,345,true,published_count_method_changes_apply
+2019,NC,North Carolina,state,9314,7046,2268,9314,2268,true,published_count_method_changes_apply
+2019,ND,North Dakota,state,557,545,12,557,12,true,published_count_method_changes_apply
+2019,NE,Nebraska,state,2365,2255,110,2365,110,true,published_count_method_changes_apply
+2019,NH,New Hampshire,state,1396,1247,149,1396,149,true,published_count_method_changes_apply
+2019,NJ,New Jersey,state,8862,7380,1482,8862,1482,true,published_count_method_changes_apply
+2019,NM,New Mexico,state,3241,1982,1259,3241,1259,true,published_count_method_changes_apply
+2019,NV,Nevada,state,7169,3362,3807,7169,3807,true,published_count_method_changes_apply
+2019,NY,New York,state,92091,88044,4047,92091,4047,true,published_count_method_changes_apply
+2019,OH,Ohio,state,10345,8838,1507,10345,1507,true,published_count_method_changes_apply
+2019,OK,Oklahoma,state,3944,2707,1237,3944,1237,true,published_count_method_changes_apply
+2019,OR,Oregon,state,15876,5734,10142,15876,10142,true,published_count_method_changes_apply
+2019,PA,Pennsylvania,state,13199,11569,1630,13199,1630,true,published_count_method_changes_apply
+2019,PR,Puerto Rico,territory,2535,635,1900,2535,1900,true,published_count_method_changes_apply
+2019,RI,Rhode Island,state,1055,984,71,1055,71,true,published_count_method_changes_apply
+2019,SC,South Carolina,state,4172,2455,1717,4172,1717,true,published_count_method_changes_apply
+2019,SD,South Dakota,state,995,761,234,995,234,true,published_count_method_changes_apply
+2019,TN,Tennessee,state,7467,4869,2598,7467,2598,true,published_count_method_changes_apply
+2019,TX,Texas,state,25848,14626,11222,25848,11222,true,published_count_method_changes_apply
+2019,US,United States (HUD reporting coverage),national,567715,356422,211293,567715,211293,true,published_count_method_changes_apply
+2019,UT,Utah,state,2798,2390,408,2798,408,true,published_count_method_changes_apply
+2019,VA,Virginia,state,5783,4924,859,5783,859,true,published_count_method_changes_apply
+2019,VI,Virgin Islands,territory,314,82,232,314,232,true,published_count_method_changes_apply
+2019,VT,Vermont,state,1089,975,114,1089,114,true,published_count_method_changes_apply
+2019,WA,Washington,state,21577,12020,9557,21577,9557,true,published_count_method_changes_apply
+2019,WI,Wisconsin,state,4538,4243,295,4538,295,true,published_count_method_changes_apply
+2019,WV,West Virginia,state,1397,1149,248,1397,248,true,published_count_method_changes_apply
+2019,WY,Wyoming,state,548,423,125,548,125,true,published_count_method_changes_apply
+2020,AK,Alaska,state,1949,1725,224,1949,224,true,published_count_method_changes_apply
+2020,AL,Alabama,state,3351,2052,1299,3351,1299,true,published_count_method_changes_apply
+2020,AR,Arkansas,state,2366,1093,1273,2366,1273,true,published_count_method_changes_apply
+2020,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2020,AZ,Arizona,state,10979,5458,5521,10979,5521,true,published_count_method_changes_apply
+2020,CA,California,state,161548,47888,113660,161548,113660,true,published_count_method_changes_apply
+2020,CO,Colorado,state,9846,6933,2913,9846,2913,true,published_count_method_changes_apply
+2020,CT,Connecticut,state,2905,2580,325,2905,325,true,published_count_method_changes_apply
+2020,DC,District of Columbia,district,6380,5727,653,6380,653,true,published_count_method_changes_apply
+2020,DE,Delaware,state,1165,1015,150,1165,150,true,published_count_method_changes_apply
+2020,FL,Florida,state,27487,14815,12672,27487,12672,true,published_count_method_changes_apply
+2020,GA,Georgia,state,10234,6078,4156,10234,4156,true,published_count_method_changes_apply
+2020,GU,Guam,territory,790,108,682,790,682,true,published_count_method_changes_apply
+2020,HI,Hawaii,state,6458,2808,3650,6458,3650,true,published_count_method_changes_apply
+2020,IA,Iowa,state,2647,2314,333,2647,333,true,published_count_method_changes_apply
+2020,ID,Idaho,state,2315,1272,1043,2315,1043,true,published_count_method_changes_apply
+2020,IL,Illinois,state,10431,8153,2278,10431,2278,true,published_count_method_changes_apply
+2020,IN,Indiana,state,5625,4659,966,5625,966,true,published_count_method_changes_apply
+2020,KS,Kansas,state,2449,1967,482,2449,482,true,published_count_method_changes_apply
+2020,KY,Kentucky,state,4011,3083,928,4011,928,true,published_count_method_changes_apply
+2020,LA,Louisiana,state,3173,2020,1153,3173,1153,true,published_count_method_changes_apply
+2020,MA,Massachusetts,state,17975,16681,1294,17975,1294,true,published_count_method_changes_apply
+2020,MD,Maryland,state,6360,5124,1236,6360,1236,true,published_count_method_changes_apply
+2020,ME,Maine,state,2097,1956,141,2097,141,true,published_count_method_changes_apply
+2020,MI,Michigan,state,8638,7599,1039,8638,1039,true,published_count_method_changes_apply
+2020,MN,Minnesota,state,7940,5991,1949,7940,1949,true,published_count_method_changes_apply
+2020,MO,Missouri,state,6527,4879,1648,6527,1648,true,published_count_method_changes_apply
+2020,MP,Northern Mariana Islands,territory,1207,2,1205,1207,1205,true,published_count_method_changes_apply
+2020,MS,Mississippi,state,1107,581,526,1107,526,true,published_count_method_changes_apply
+2020,MT,Montana,state,1545,1085,460,1545,460,true,published_count_method_changes_apply
+2020,NC,North Carolina,state,9280,6722,2558,9280,2558,true,published_count_method_changes_apply
+2020,ND,North Dakota,state,541,507,34,541,34,true,published_count_method_changes_apply
+2020,NE,Nebraska,state,2404,2261,143,2404,143,true,published_count_method_changes_apply
+2020,NH,New Hampshire,state,1675,1327,348,1675,348,true,published_count_method_changes_apply
+2020,NJ,New Jersey,state,9662,7881,1781,9662,1781,true,published_count_method_changes_apply
+2020,NM,New Mexico,state,3333,2074,1259,3333,1259,true,published_count_method_changes_apply
+2020,NV,Nevada,state,6900,2691,4209,6900,4209,true,published_count_method_changes_apply
+2020,NY,New York,state,91271,86714,4557,91271,4557,true,published_count_method_changes_apply
+2020,OH,Ohio,state,10655,8811,1844,10655,1844,true,published_count_method_changes_apply
+2020,OK,Oklahoma,state,3932,2688,1244,3932,1244,true,published_count_method_changes_apply
+2020,OR,Oregon,state,14655,5778,8877,14655,8877,true,published_count_method_changes_apply
+2020,PA,Pennsylvania,state,13375,11518,1857,13375,1857,true,published_count_method_changes_apply
+2020,PR,Puerto Rico,territory,2451,551,1900,2451,1900,true,published_count_method_changes_apply
+2020,RI,Rhode Island,state,1104,996,108,1104,108,true,published_count_method_changes_apply
+2020,SC,South Carolina,state,4287,2583,1704,4287,1704,true,published_count_method_changes_apply
+2020,SD,South Dakota,state,1058,812,246,1058,246,true,published_count_method_changes_apply
+2020,TN,Tennessee,state,7256,4472,2784,7256,2784,true,published_count_method_changes_apply
+2020,TX,Texas,state,27229,14017,13212,27229,13212,true,published_count_method_changes_apply
+2020,US,United States (HUD reporting coverage),national,580466,354386,226080,580466,226080,true,published_count_method_changes_apply
+2020,UT,Utah,state,3131,2427,704,3131,704,true,published_count_method_changes_apply
+2020,VA,Virginia,state,5957,4989,968,5957,968,true,published_count_method_changes_apply
+2020,VI,Virgin Islands,territory,304,72,232,304,232,true,published_count_method_changes_apply
+2020,VT,Vermont,state,1110,996,114,1110,114,true,published_count_method_changes_apply
+2020,WA,Washington,state,22923,12109,10814,22923,10814,true,published_count_method_changes_apply
+2020,WI,Wisconsin,state,4515,4191,324,4515,324,true,published_count_method_changes_apply
+2020,WV,West Virginia,state,1341,1064,277,1341,277,true,published_count_method_changes_apply
+2020,WY,Wyoming,state,612,489,123,612,123,true,published_count_method_changes_apply
+2021,AK,Alaska,state,1949,1797,152,,,false,covid_incomplete_unsheltered_2021
+2021,AL,Alabama,state,2556,1626,930,,,false,covid_incomplete_unsheltered_2021
+2021,AR,Arkansas,state,2139,1470,669,,,false,covid_incomplete_unsheltered_2021
+2021,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2021,AZ,Arizona,state,5460,5460,0,,,false,covid_incomplete_unsheltered_2021
+2021,CA,California,state,57468,51429,6039,,,false,covid_incomplete_unsheltered_2021
+2021,CO,Colorado,state,8544,8016,528,,,false,covid_incomplete_unsheltered_2021
+2021,CT,Connecticut,state,2593,2165,428,,,false,covid_incomplete_unsheltered_2021
+2021,DC,District of Columbia,district,5111,4430,681,,,false,covid_incomplete_unsheltered_2021
+2021,DE,Delaware,state,1579,1579,0,,,false,covid_incomplete_unsheltered_2021
+2021,FL,Florida,state,21121,13393,7728,,,false,covid_incomplete_unsheltered_2021
+2021,GA,Georgia,state,5486,5232,254,,,false,covid_incomplete_unsheltered_2021
+2021,GU,Guam,territory,199,199,0,,,false,covid_incomplete_unsheltered_2021
+2021,HI,Hawaii,state,2490,2490,0,,,false,covid_incomplete_unsheltered_2021
+2021,IA,Iowa,state,2534,2006,528,,,false,covid_incomplete_unsheltered_2021
+2021,ID,Idaho,state,1889,1017,872,,,false,covid_incomplete_unsheltered_2021
+2021,IL,Illinois,state,7958,6933,1025,,,false,covid_incomplete_unsheltered_2021
+2021,IN,Indiana,state,4975,4050,925,,,false,covid_incomplete_unsheltered_2021
+2021,KS,Kansas,state,1803,1600,203,,,false,covid_incomplete_unsheltered_2021
+2021,KY,Kentucky,state,2544,2287,257,,,false,covid_incomplete_unsheltered_2021
+2021,LA,Louisiana,state,2131,1613,518,,,false,covid_incomplete_unsheltered_2021
+2021,MA,Massachusetts,state,15079,13944,1135,,,false,covid_incomplete_unsheltered_2021
+2021,MD,Maryland,state,4550,4048,502,,,false,covid_incomplete_unsheltered_2021
+2021,ME,Maine,state,2063,2063,0,,,false,covid_incomplete_unsheltered_2021
+2021,MI,Michigan,state,6757,6546,211,,,false,covid_incomplete_unsheltered_2021
+2021,MN,Minnesota,state,6775,6461,314,,,false,covid_incomplete_unsheltered_2021
+2021,MO,Missouri,state,4926,4079,847,,,false,covid_incomplete_unsheltered_2021
+2021,MP,Northern Mariana Islands,territory,2,2,0,,,false,covid_incomplete_unsheltered_2021
+2021,MS,Mississippi,state,626,359,267,,,false,covid_incomplete_unsheltered_2021
+2021,MT,Montana,state,1801,1168,633,,,false,covid_incomplete_unsheltered_2021
+2021,NC,North Carolina,state,7249,5612,1637,,,false,covid_incomplete_unsheltered_2021
+2021,ND,North Dakota,state,548,474,74,,,false,covid_incomplete_unsheltered_2021
+2021,NE,Nebraska,state,1935,1776,159,,,false,covid_incomplete_unsheltered_2021
+2021,NH,New Hampshire,state,1491,1171,320,,,false,covid_incomplete_unsheltered_2021
+2021,NJ,New Jersey,state,8262,7443,819,,,false,covid_incomplete_unsheltered_2021
+2021,NM,New Mexico,state,2747,1972,775,,,false,covid_incomplete_unsheltered_2021
+2021,NV,Nevada,state,7090,3293,3797,,,false,covid_incomplete_unsheltered_2021
+2021,NY,New York,state,78920,76051,2869,,,false,covid_incomplete_unsheltered_2021
+2021,OH,Ohio,state,7915,7762,153,,,false,covid_incomplete_unsheltered_2021
+2021,OK,Oklahoma,state,2694,2331,363,,,false,covid_incomplete_unsheltered_2021
+2021,OR,Oregon,state,9048,5178,3870,,,false,covid_incomplete_unsheltered_2021
+2021,PA,Pennsylvania,state,10339,9364,975,,,false,covid_incomplete_unsheltered_2021
+2021,PR,Puerto Rico,territory,439,439,0,,,false,covid_incomplete_unsheltered_2021
+2021,RI,Rhode Island,state,1267,1086,181,,,false,covid_incomplete_unsheltered_2021
+2021,SC,South Carolina,state,3207,2042,1165,,,false,covid_incomplete_unsheltered_2021
+2021,SD,South Dakota,state,817,817,0,,,false,covid_incomplete_unsheltered_2021
+2021,TN,Tennessee,state,6823,3443,3380,,,false,covid_incomplete_unsheltered_2021
+2021,TX,Texas,state,17295,11275,6020,,,false,covid_incomplete_unsheltered_2021
+2021,US,United States (HUD reporting coverage),national,380630,326126,54504,,,false,covid_incomplete_unsheltered_2021
+2021,UT,Utah,state,3565,2410,1155,,,false,covid_incomplete_unsheltered_2021
+2021,VA,Virginia,state,5812,5335,477,,,false,covid_incomplete_unsheltered_2021
+2021,VI,Virgin Islands,territory,177,64,113,,,false,covid_incomplete_unsheltered_2021
+2021,VT,Vermont,state,2591,2591,0,,,false,covid_incomplete_unsheltered_2021
+2021,WA,Washington,state,11511,11511,0,,,false,covid_incomplete_unsheltered_2021
+2021,WI,Wisconsin,state,4237,3996,241,,,false,covid_incomplete_unsheltered_2021
+2021,WV,West Virginia,state,1138,823,315,,,false,covid_incomplete_unsheltered_2021
+2021,WY,Wyoming,state,405,405,0,,,false,covid_incomplete_unsheltered_2021
+2022,AK,Alaska,state,2320,1963,357,2320,357,true,published_count_method_changes_apply
+2022,AL,Alabama,state,3752,2172,1580,3752,1580,true,published_count_method_changes_apply
+2022,AR,Arkansas,state,2459,1163,1296,2459,1296,true,published_count_method_changes_apply
+2022,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2022,AZ,Arizona,state,13553,5526,8027,13553,8027,true,published_count_method_changes_apply
+2022,CA,California,state,171521,56030,115491,171521,115491,true,published_count_method_changes_apply
+2022,CO,Colorado,state,10397,7241,3156,10397,3156,true,published_count_method_changes_apply
+2022,CT,Connecticut,state,2930,2636,294,2930,294,true,published_count_method_changes_apply
+2022,DC,District of Columbia,district,4410,3720,690,4410,690,true,published_count_method_changes_apply
+2022,DE,Delaware,state,2369,2215,154,2369,154,true,published_count_method_changes_apply
+2022,FL,Florida,state,25959,14213,11746,25959,11746,true,published_count_method_changes_apply
+2022,GA,Georgia,state,10689,5154,5535,10689,5535,true,published_count_method_changes_apply
+2022,GU,Guam,territory,1087,207,880,1087,880,true,published_count_method_changes_apply
+2022,HI,Hawaii,state,5967,2224,3743,5967,3743,true,published_count_method_changes_apply
+2022,IA,Iowa,state,2419,2013,406,2419,406,true,published_count_method_changes_apply
+2022,ID,Idaho,state,1998,1110,888,1998,888,true,published_count_method_changes_apply
+2022,IL,Illinois,state,9212,7311,1901,9212,1901,true,published_count_method_changes_apply
+2022,IN,Indiana,state,5449,4650,799,5449,799,true,published_count_method_changes_apply
+2022,KS,Kansas,state,2397,1699,698,2397,698,true,published_count_method_changes_apply
+2022,KY,Kentucky,state,3984,2900,1084,3984,1084,true,published_count_method_changes_apply
+2022,LA,Louisiana,state,7373,6138,1235,7373,1235,true,published_count_method_changes_apply
+2022,MA,Massachusetts,state,15507,14372,1135,15507,1135,true,published_count_method_changes_apply
+2022,MD,Maryland,state,5349,4458,891,5349,891,true,published_count_method_changes_apply
+2022,ME,Maine,state,4411,4247,164,4411,164,true,published_count_method_changes_apply
+2022,MI,Michigan,state,8206,7306,900,8206,900,true,published_count_method_changes_apply
+2022,MN,Minnesota,state,7917,6148,1769,7917,1769,true,published_count_method_changes_apply
+2022,MO,Missouri,state,5992,4391,1601,5992,1601,true,published_count_method_changes_apply
+2022,MP,Northern Mariana Islands,territory,1207,2,1205,1207,1205,true,published_count_method_changes_apply
+2022,MS,Mississippi,state,1196,435,761,1196,761,true,published_count_method_changes_apply
+2022,MT,Montana,state,1585,1292,293,1585,293,true,published_count_method_changes_apply
+2022,NC,North Carolina,state,9382,5757,3625,9382,3625,true,published_count_method_changes_apply
+2022,ND,North Dakota,state,610,527,83,610,83,true,published_count_method_changes_apply
+2022,NE,Nebraska,state,2246,2030,216,2246,216,true,published_count_method_changes_apply
+2022,NH,New Hampshire,state,1605,1274,331,1605,331,true,published_count_method_changes_apply
+2022,NJ,New Jersey,state,8752,7776,976,8752,976,true,published_count_method_changes_apply
+2022,NM,New Mexico,state,2560,2006,554,2560,554,true,published_count_method_changes_apply
+2022,NV,Nevada,state,7618,4051,3567,7618,3567,true,published_count_method_changes_apply
+2022,NY,New York,state,74178,70140,4038,74178,4038,true,published_count_method_changes_apply
+2022,OH,Ohio,state,10654,8706,1948,10654,1948,true,published_count_method_changes_apply
+2022,OK,Oklahoma,state,3754,2437,1317,3754,1317,true,published_count_method_changes_apply
+2022,OR,Oregon,state,17959,6871,11088,17959,11088,true,published_count_method_changes_apply
+2022,PA,Pennsylvania,state,12691,11085,1606,12691,1606,true,published_count_method_changes_apply
+2022,PR,Puerto Rico,territory,2215,487,1728,2215,1728,true,published_count_method_changes_apply
+2022,RI,Rhode Island,state,1577,1329,248,1577,248,true,published_count_method_changes_apply
+2022,SC,South Carolina,state,3608,2374,1234,3608,1234,true,published_count_method_changes_apply
+2022,SD,South Dakota,state,1389,1047,342,1389,342,true,published_count_method_changes_apply
+2022,TN,Tennessee,state,10567,4434,6133,10567,6133,true,published_count_method_changes_apply
+2022,TX,Texas,state,24432,13461,10971,24432,10971,true,published_count_method_changes_apply
+2022,US,United States (HUD reporting coverage),national,582462,348630,233832,582462,233832,true,published_count_method_changes_apply
+2022,UT,Utah,state,3557,2684,873,3557,873,true,published_count_method_changes_apply
+2022,VA,Virginia,state,6529,5844,685,6529,685,true,published_count_method_changes_apply
+2022,VI,Virgin Islands,territory,175,62,113,175,113,true,published_count_method_changes_apply
+2022,VT,Vermont,state,2780,2735,45,2780,45,true,published_count_method_changes_apply
+2022,WA,Washington,state,25211,12543,12668,25211,12668,true,published_count_method_changes_apply
+2022,WI,Wisconsin,state,4775,4474,301,4775,301,true,published_count_method_changes_apply
+2022,WV,West Virginia,state,1375,976,399,1375,399,true,published_count_method_changes_apply
+2022,WY,Wyoming,state,648,584,64,648,64,true,published_count_method_changes_apply
+2023,AK,Alaska,state,2614,2146,468,2614,468,true,published_count_method_changes_apply
+2023,AL,Alabama,state,3304,1848,1456,3304,1456,true,published_count_method_changes_apply
+2023,AR,Arkansas,state,2609,1287,1322,2609,1322,true,published_count_method_changes_apply
+2023,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2023,AZ,Arizona,state,14237,6622,7615,14237,7615,true,published_count_method_changes_apply
+2023,CA,California,state,181399,57976,123423,181399,123423,true,published_count_method_changes_apply
+2023,CO,Colorado,state,14439,9694,4745,14439,4745,true,published_count_method_changes_apply
+2023,CT,Connecticut,state,3015,2514,501,3015,501,true,published_count_method_changes_apply
+2023,DC,District of Columbia,district,4922,4097,825,4922,825,true,published_count_method_changes_apply
+2023,DE,Delaware,state,1245,1047,198,1245,198,true,published_count_method_changes_apply
+2023,FL,Florida,state,30756,15274,15482,30756,15482,true,published_count_method_changes_apply
+2023,GA,Georgia,state,12294,6466,5828,12294,5828,true,published_count_method_changes_apply
+2023,GU,Guam,territory,1075,174,901,1075,901,true,published_count_method_changes_apply
+2023,HI,Hawaii,state,6223,2316,3907,6223,3907,true,published_count_method_changes_apply
+2023,IA,Iowa,state,2653,2197,456,2653,456,true,published_count_method_changes_apply
+2023,ID,Idaho,state,2298,1240,1058,2298,1058,true,published_count_method_changes_apply
+2023,IL,Illinois,state,11947,10328,1619,11947,1619,true,published_count_method_changes_apply
+2023,IN,Indiana,state,6017,4856,1161,6017,1161,true,published_count_method_changes_apply
+2023,KS,Kansas,state,2636,1881,755,2636,755,true,published_count_method_changes_apply
+2023,KY,Kentucky,state,4766,3296,1470,4766,1470,true,published_count_method_changes_apply
+2023,LA,Louisiana,state,3169,1770,1399,3169,1399,true,published_count_method_changes_apply
+2023,MA,Massachusetts,state,19141,17779,1362,19141,1362,true,published_count_method_changes_apply
+2023,MD,Maryland,state,5865,4913,952,5865,952,true,published_count_method_changes_apply
+2023,ME,Maine,state,4258,3959,299,4258,299,true,published_count_method_changes_apply
+2023,MI,Michigan,state,8997,7662,1335,8997,1335,true,published_count_method_changes_apply
+2023,MN,Minnesota,state,8393,6717,1676,8393,1676,true,published_count_method_changes_apply
+2023,MO,Missouri,state,6708,4695,2013,6708,2013,true,published_count_method_changes_apply
+2023,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2023,MS,Mississippi,state,982,538,444,982,444,true,published_count_method_changes_apply
+2023,MT,Montana,state,2178,1682,496,2178,496,true,published_count_method_changes_apply
+2023,NC,North Carolina,state,9754,6311,3443,9754,3443,true,published_count_method_changes_apply
+2023,ND,North Dakota,state,784,608,176,784,176,true,published_count_method_changes_apply
+2023,NE,Nebraska,state,2462,2150,312,2462,312,true,published_count_method_changes_apply
+2023,NH,New Hampshire,state,2441,2103,338,2441,338,true,published_count_method_changes_apply
+2023,NJ,New Jersey,state,10264,8856,1408,10264,1408,true,published_count_method_changes_apply
+2023,NM,New Mexico,state,3842,2242,1600,3842,1600,true,published_count_method_changes_apply
+2023,NV,Nevada,state,8666,4111,4555,8666,4555,true,published_count_method_changes_apply
+2023,NY,New York,state,103200,98193,5007,103200,5007,true,published_count_method_changes_apply
+2023,OH,Ohio,state,11386,8983,2403,11386,2403,true,published_count_method_changes_apply
+2023,OK,Oklahoma,state,4648,2743,1905,4648,1905,true,published_count_method_changes_apply
+2023,OR,Oregon,state,20142,7138,13004,20142,13004,true,published_count_method_changes_apply
+2023,PA,Pennsylvania,state,12556,10792,1764,12556,1764,true,published_count_method_changes_apply
+2023,PR,Puerto Rico,territory,2242,472,1770,2242,1770,true,published_count_method_changes_apply
+2023,RI,Rhode Island,state,1810,1476,334,1810,334,true,published_count_method_changes_apply
+2023,SC,South Carolina,state,4053,2726,1327,4053,1327,true,published_count_method_changes_apply
+2023,SD,South Dakota,state,1282,972,310,1282,310,true,published_count_method_changes_apply
+2023,TN,Tennessee,state,9215,4694,4521,9215,4521,true,published_count_method_changes_apply
+2023,TX,Texas,state,27377,15691,11686,27377,11686,true,published_count_method_changes_apply
+2023,US,United States (HUD reporting coverage),national,653104,396494,256610,653104,256610,true,published_count_method_changes_apply
+2023,UT,Utah,state,3687,2707,980,3687,980,true,published_count_method_changes_apply
+2023,VA,Virginia,state,6761,5427,1334,6761,1334,true,published_count_method_changes_apply
+2023,VI,Virgin Islands,territory,252,47,205,252,205,true,published_count_method_changes_apply
+2023,VT,Vermont,state,3295,3158,137,3295,137,true,published_count_method_changes_apply
+2023,WA,Washington,state,28036,14083,13953,28036,13953,true,published_count_method_changes_apply
+2023,WI,Wisconsin,state,4861,4403,458,4861,458,true,published_count_method_changes_apply
+2023,WV,West Virginia,state,1416,960,456,1416,456,true,published_count_method_changes_apply
+2023,WY,Wyoming,state,532,474,58,532,58,true,published_count_method_changes_apply
+2024,AK,Alaska,state,2686,2207,479,2686,479,true,published_count_method_changes_apply
+2024,AL,Alabama,state,4601,1903,2698,4601,2698,true,published_count_method_changes_apply
+2024,AR,Arkansas,state,2783,1449,1334,2783,1334,true,published_count_method_changes_apply
+2024,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2024,AZ,Arizona,state,14737,7446,7291,14737,7291,true,published_count_method_changes_apply
+2024,CA,California,state,187084,63110,123974,187084,123974,true,published_count_method_changes_apply
+2024,CO,Colorado,state,18715,13924,4791,18715,4791,true,published_count_method_changes_apply
+2024,CT,Connecticut,state,3410,2836,574,3410,574,true,published_count_method_changes_apply
+2024,DC,District of Columbia,district,5616,4716,900,5616,900,true,published_count_method_changes_apply
+2024,DE,Delaware,state,1358,1120,238,1358,238,true,published_count_method_changes_apply
+2024,FL,Florida,state,31362,14494,16868,31362,16868,true,published_count_method_changes_apply
+2024,GA,Georgia,state,12290,5617,6673,12290,6673,true,published_count_method_changes_apply
+2024,GU,Guam,territory,1249,145,1104,1249,1104,true,published_count_method_changes_apply
+2024,HI,Hawaii,state,11637,7595,4042,11637,4042,true,published_count_method_changes_apply
+2024,IA,Iowa,state,2631,2167,464,2631,464,true,published_count_method_changes_apply
+2024,ID,Idaho,state,2750,1376,1374,2750,1374,true,published_count_method_changes_apply
+2024,IL,Illinois,state,25832,23168,2664,25832,2664,true,published_count_method_changes_apply
+2024,IN,Indiana,state,6285,4808,1477,6285,1477,true,published_count_method_changes_apply
+2024,KS,Kansas,state,2793,1889,904,2793,904,true,published_count_method_changes_apply
+2024,KY,Kentucky,state,5231,3515,1716,5231,1716,true,published_count_method_changes_apply
+2024,LA,Louisiana,state,3469,1911,1558,3469,1558,true,published_count_method_changes_apply
+2024,MA,Massachusetts,state,29360,27725,1635,29360,1635,true,published_count_method_changes_apply
+2024,MD,Maryland,state,6069,5033,1036,6069,1036,true,published_count_method_changes_apply
+2024,ME,Maine,state,2702,2429,273,2702,273,true,published_count_method_changes_apply
+2024,MI,Michigan,state,9739,8116,1623,9739,1623,true,published_count_method_changes_apply
+2024,MN,Minnesota,state,9201,7117,2084,9201,2084,true,published_count_method_changes_apply
+2024,MO,Missouri,state,7312,4928,2384,7312,2384,true,published_count_method_changes_apply
+2024,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2024,MS,Mississippi,state,1041,555,486,1041,486,true,published_count_method_changes_apply
+2024,MT,Montana,state,2008,1432,576,2008,576,true,published_count_method_changes_apply
+2024,NC,North Carolina,state,11626,7103,4523,11626,4523,true,published_count_method_changes_apply
+2024,ND,North Dakota,state,865,675,190,865,190,true,published_count_method_changes_apply
+2024,NE,Nebraska,state,2720,2419,301,2720,301,true,published_count_method_changes_apply
+2024,NH,New Hampshire,state,2245,1666,579,2245,579,true,published_count_method_changes_apply
+2024,NJ,New Jersey,state,12762,10995,1767,12762,1767,true,published_count_method_changes_apply
+2024,NM,New Mexico,state,4631,2389,2242,4631,2242,true,published_count_method_changes_apply
+2024,NV,Nevada,state,10106,5192,4914,10106,4914,true,published_count_method_changes_apply
+2024,NY,New York,state,158019,152381,5638,158019,5638,true,published_count_method_changes_apply
+2024,OH,Ohio,state,11759,9380,2379,11759,2379,true,published_count_method_changes_apply
+2024,OK,Oklahoma,state,5467,3251,2216,5467,2216,true,published_count_method_changes_apply
+2024,OR,Oregon,state,22875,8684,14191,22875,14191,true,published_count_method_changes_apply
+2024,PA,Pennsylvania,state,14088,11453,2635,14088,2635,true,published_count_method_changes_apply
+2024,PR,Puerto Rico,territory,2096,531,1565,2096,1565,true,published_count_method_changes_apply
+2024,RI,Rhode Island,state,2442,1908,534,2442,534,true,published_count_method_changes_apply
+2024,SC,South Carolina,state,4593,2747,1846,4593,1846,true,published_count_method_changes_apply
+2024,SD,South Dakota,state,1338,1111,227,1338,227,true,published_count_method_changes_apply
+2024,TN,Tennessee,state,8280,3932,4348,8280,4348,true,published_count_method_changes_apply
+2024,TX,Texas,state,27987,15648,12339,27987,12339,true,published_count_method_changes_apply
+2024,US,United States (HUD reporting coverage),national,771480,497256,274224,771480,274224,true,published_count_method_changes_apply
+2024,UT,Utah,state,3869,2861,1008,3869,1008,true,published_count_method_changes_apply
+2024,VA,Virginia,state,7141,5560,1581,7141,1581,true,published_count_method_changes_apply
+2024,VI,Virgin Islands,territory,279,74,205,279,205,true,published_count_method_changes_apply
+2024,VT,Vermont,state,3458,3291,167,3458,167,true,published_count_method_changes_apply
+2024,WA,Washington,state,31554,15332,16222,31554,16222,true,published_count_method_changes_apply
+2024,WI,Wisconsin,state,5049,4539,510,5049,510,true,published_count_method_changes_apply
+2024,WV,West Virginia,state,1779,991,788,1779,788,true,published_count_method_changes_apply
+2024,WY,Wyoming,state,501,412,89,501,89,true,published_count_method_changes_apply
+2025,AK,Alaska,state,2655,2081,574,2655,574,true,2025_carryforward_rules_apply
+2025,AL,Alabama,state,4137,1912,2225,4137,2225,true,2025_carryforward_rules_apply
+2025,AR,Arkansas,state,2720,1274,1446,2720,1446,true,2025_carryforward_rules_apply
+2025,AS,American Samoa,territory,,,,,,false,source_counts_missing
+2025,AZ,Arizona,state,15259,6762,8497,15259,8497,true,2025_carryforward_rules_apply
+2025,CA,California,state,181934,66351,115583,181934,115583,true,2025_carryforward_rules_apply
+2025,CO,Colorado,state,16687,11614,5073,16687,5073,true,2025_carryforward_rules_apply
+2025,CT,Connecticut,state,3735,2902,833,3735,833,true,2025_carryforward_rules_apply
+2025,DC,District of Columbia,district,5138,4340,798,5138,798,true,2025_carryforward_rules_apply
+2025,DE,Delaware,state,1573,1406,167,1573,167,true,2025_carryforward_rules_apply
+2025,FL,Florida,state,27888,14726,13162,27888,13162,true,2025_carryforward_rules_apply
+2025,GA,Georgia,state,12284,5631,6653,12284,6653,true,2025_carryforward_rules_apply
+2025,GU,Guam,territory,861,82,779,861,779,true,2025_carryforward_rules_apply
+2025,HI,Hawaii,state,6828,2786,4042,6828,4042,true,2025_carryforward_rules_apply
+2025,IA,Iowa,state,2816,2205,611,2816,611,true,2025_carryforward_rules_apply
+2025,ID,Idaho,state,2697,1349,1348,2697,1348,true,2025_carryforward_rules_apply
+2025,IL,Illinois,state,14576,12502,2074,14576,2074,true,2025_carryforward_rules_apply
+2025,IN,Indiana,state,6675,5143,1532,6675,1532,true,2025_carryforward_rules_apply
+2025,KS,Kansas,state,2658,1830,828,2658,828,true,2025_carryforward_rules_apply
+2025,KY,Kentucky,state,5789,3791,1998,5789,1998,true,2025_carryforward_rules_apply
+2025,LA,Louisiana,state,3688,2136,1552,3688,1552,true,2025_carryforward_rules_apply
+2025,MA,Massachusetts,state,28311,26563,1748,28311,1748,true,2025_carryforward_rules_apply
+2025,MD,Maryland,state,7120,6219,901,7120,901,true,2025_carryforward_rules_apply
+2025,ME,Maine,state,2413,2132,281,2413,281,true,2025_carryforward_rules_apply
+2025,MI,Michigan,state,10155,8439,1716,10155,1716,true,2025_carryforward_rules_apply
+2025,MN,Minnesota,state,8392,6571,1821,8392,1821,true,2025_carryforward_rules_apply
+2025,MO,Missouri,state,8345,5713,2632,8345,2632,true,2025_carryforward_rules_apply
+2025,MP,Northern Mariana Islands,territory,,,,,,false,source_counts_missing
+2025,MS,Mississippi,state,1245,726,519,1245,519,true,2025_carryforward_rules_apply
+2025,MT,Montana,state,2263,1557,706,2263,706,true,2025_carryforward_rules_apply
+2025,NC,North Carolina,state,15512,10712,4800,15512,4800,true,2025_carryforward_rules_apply
+2025,ND,North Dakota,state,861,695,166,861,166,true,2025_carryforward_rules_apply
+2025,NE,Nebraska,state,2656,2369,287,2656,287,true,2025_carryforward_rules_apply
+2025,NH,New Hampshire,state,2406,1754,652,2406,652,true,2025_carryforward_rules_apply
+2025,NJ,New Jersey,state,13714,11728,1986,13714,1986,true,2025_carryforward_rules_apply
+2025,NM,New Mexico,state,4683,2537,2146,4683,2146,true,2025_carryforward_rules_apply
+2025,NV,Nevada,state,9905,4991,4914,9905,4914,true,2025_carryforward_rules_apply
+2025,NY,New York,state,145560,139704,5856,145560,5856,true,2025_carryforward_rules_apply
+2025,OH,Ohio,state,12196,9718,2478,12196,2478,true,2025_carryforward_rules_apply
+2025,OK,Oklahoma,state,5174,3239,1935,5174,1935,true,2025_carryforward_rules_apply
+2025,OR,Oregon,state,27202,10702,16500,27202,16500,true,2025_carryforward_rules_apply
+2025,PA,Pennsylvania,state,14834,11952,2882,14834,2882,true,2025_carryforward_rules_apply
+2025,PR,Puerto Rico,territory,2060,478,1582,2060,1582,true,2025_carryforward_rules_apply
+2025,RI,Rhode Island,state,2373,1755,618,2373,618,true,2025_carryforward_rules_apply
+2025,SC,South Carolina,state,4398,2975,1423,4398,1423,true,2025_carryforward_rules_apply
+2025,SD,South Dakota,state,1450,1087,363,1450,363,true,2025_carryforward_rules_apply
+2025,TN,Tennessee,state,8850,4774,4076,8850,4076,true,2025_carryforward_rules_apply
+2025,TX,Texas,state,28031,15870,12161,28031,12161,true,2025_carryforward_rules_apply
+2025,US,United States (HUD reporting coverage),national,745652,479332,266320,745652,266320,true,2025_carryforward_rules_apply
+2025,UT,Utah,state,4584,3538,1046,4584,1046,true,2025_carryforward_rules_apply
+2025,VA,Virginia,state,7240,5891,1349,7240,1349,true,2025_carryforward_rules_apply
+2025,VI,Virgin Islands,territory,311,70,241,311,241,true,2025_carryforward_rules_apply
+2025,VT,Vermont,state,3386,3116,270,3386,270,true,2025_carryforward_rules_apply
+2025,WA,Washington,state,31721,14688,17033,31721,17033,true,2025_carryforward_rules_apply
+2025,WI,Wisconsin,state,5243,4767,476,5243,476,true,2025_carryforward_rules_apply
+2025,WV,West Virginia,state,1925,1042,883,1925,883,true,2025_carryforward_rules_apply
+2025,WY,Wyoming,state,535,437,98,535,98,true,2025_carryforward_rules_apply
