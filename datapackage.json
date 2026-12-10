@@ -1,6 +1,6 @@
 {
   "name": "us-homelessness",
-  "title": "US homelessness point-in-time estimates",
+  "title": "US homelessness by state",
   "description": "People experiencing homelessness on one night each year in the US, by state, 2007–2025, from HUD's point-in-time counts. About 750,000 people in 2025, more than a third of them unsheltered.",
   "status": "structured",
   "licenses": [
@@ -200,7 +200,7 @@
   "views": [
     {
       "name": "national-pit-trend",
-      "title": "HUD national point-in-time estimates, 2007–2025",
+      "title": "US homelessness fell until 2016, then rose to a record in 2024",
       "description": "Counts on one night, typically in January. Overall and unsheltered lines have an explicit 2021 gap; sheltered counts remain. 2025 includes official carryforwards of some 2024 local counts.",
       "resourceName": "national-trend",
       "specType": "plot",
@@ -213,7 +213,7 @@
         },
         "y": {
           "grid": true,
-          "label": "People in the PIT estimate",
+          "label": "People homeless on one night",
           "domain": [
             0,
             850000
@@ -351,7 +351,7 @@
     },
     {
       "name": "latest-state-unsheltered-shares",
-      "title": "Highest unsheltered shares among states and DC, 2025",
+      "title": "California, Oregon and Hawaii have the highest unsheltered shares, 2025",
       "description": "Fifteen highest shares of each jurisdiction’s reported PIT total; this is not a population homelessness rate. Official 2025 counts may include local 2024 carryforwards. Territories remain in the main data but are not part of this state/DC comparison.",
       "resourceName": "latest-state-shares",
       "specType": "plot",
@@ -360,7 +360,7 @@
         "marginLeft": 140,
         "x": {
           "grid": true,
-          "label": "Unsheltered share of PIT count (%)",
+          "label": "Unsheltered share of homeless count (%)",
           "domain": [
             0,
             70
