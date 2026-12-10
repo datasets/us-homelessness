@@ -1,7 +1,7 @@
 {
   "name": "us-homelessness",
   "title": "US homelessness point-in-time estimates",
-  "description": "HUD state, territory and national sheltered and unsheltered PIT estimates, 2007–2025. Raw reported values preserved; comparable total and unsheltered trends omit incomplete 2021 counts. Frozen 2025 workbook snapshot.",
+  "description": "People experiencing homelessness on one night each year in the US, by state, 2007–2025, from HUD's point-in-time counts. About 750,000 people in 2025, more than a third of them unsheltered.",
   "status": "structured",
   "licenses": [
     {
