@@ -1,4 +1,4 @@
-HUD estimates of people experiencing homelessness on a single night, typically in January, from 2007 through 2025. The data cover states, the District of Columbia, reporting territories and the published national total. They measure a point-in-time snapshot—not everyone who experienced homelessness during a year.
+About 750,000 people in the US were homeless on one night in 2025, more than a third of them unsheltered, after a record count in 2024. HUD estimates of people experiencing homelessness on a single night, typically in January, from 2007 through 2025. The data cover states, the District of Columbia, reporting territories and the published national total. They measure a point-in-time snapshot—not everyone who experienced homelessness during a year.
 
 ## What stands out
 
