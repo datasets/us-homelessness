@@ -6,7 +6,7 @@ HUD's 2025 estimate was about 750,000 people, including about 270,000 in unshelt
 
 ## Stories from this data
 
-- [Why does California have so many homeless people?](https://datahub.io/blog/homelessness-lost-ground): Drugs, say some.
+- [Why does California have so many homeless people?](https://datahub.io/blog/homelessness-lost-ground): Drugs, say some. Sunshine, say others. But West Virginia's drug problem is far deadlier, Florida has plenty of sun, and neither has anything like California's problem.
 
 ## Data
 
