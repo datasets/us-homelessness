@@ -4,6 +4,10 @@ About 750,000 people in the US were homeless on one night in 2025, more than a t
 
 HUD's 2025 estimate was about 750,000 people, including about 270,000 in unsheltered locations—roughly 36% of the total. The reported total was about 3.3% below 2024. That change compares published snapshots: some 2025 local values were carried forward from 2024, so it is not a new count everywhere.
 
+## Stories from this data
+
+- [Why does California have so many homeless people?](https://datahub.io/blog/homelessness-lost-ground): Drugs, say some.
+
 ## Data
 
 - [Geography-by-year CSV](https://datahub.io/core/us-homelessness/_r/-/data/geography-year.csv): 1,070 rows preserving reported overall, sheltered and unsheltered counts, alongside trend-eligible columns and comparability flags.
